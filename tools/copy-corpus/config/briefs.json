@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "en-case-1-haiku",
+  "lang": "en",
+  "genre": "case",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write a case study for our website about how we built a new booking app for Pulse, a gym chain in Denver.",
+  "ref": "T001"
+ },
+ {
+  "id": "en-case-1-opus",
+  "lang": "en",
+  "genre": "case",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write a case study for our website about how we built a new booking app for Pulse, a gym chain in Denver.",
+  "ref": "T002"
+ },
+ {
+  "id": "en-case-1-sonnet",
+  "lang": "en",
+  "genre": "case",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write a case study for our website about how we built a new booking app for Pulse, a gym chain in Denver.",
+  "ref": "T003"
+ },
+ {
+  "id": "sv-case-1-haiku",
+  "lang": "sv",
+  "genre": "case",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv ett kundcase till vår webbplats om hur vi byggde en ny bokningsapp för gymkedjan Puls i Uppsala.",
+  "ref": "T004"
+ },
+ {
+  "id": "sv-case-1-opus",
+  "lang": "sv",
+  "genre": "case",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv ett kundcase till vår webbplats om hur vi byggde en ny bokningsapp för gymkedjan Puls i Uppsala.",
+  "ref": "T005"
+ },
+ {
+  "id": "sv-case-1-sonnet",
+  "lang": "sv",
+  "genre": "case",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv ett kundcase till vår webbplats om hur vi byggde en ny bokningsapp för gymkedjan Puls i Uppsala.",
+  "ref": "T006"
+ },
+ {
+  "id": "en-email-1-haiku",
+  "lang": "en",
+  "genre": "email",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Reply to a customer who got the wrong size running shoes (ordered 9, got 11) and is annoyed because they needed them for a race this weekend. We're an online store called Stride Box.",
+  "ref": "T007"
+ },
+ {
+  "id": "en-email-1-opus",
+  "lang": "en",
+  "genre": "email",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Reply to a customer who got the wrong size running shoes (ordered 9, got 11) and is annoyed because they needed them for a race this weekend. We're an online store called Stride Box.",
+  "ref": "T008"
+ },
+ {
+  "id": "en-email-1-sonnet",
+  "lang": "en",
+  "genre": "email",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Reply to a customer who got the wrong size running shoes (ordered 9, got 11) and is annoyed because they needed them for a race this weekend. We're an online store called Stride Box.",
+  "ref": "T009"
+ },
+ {
+  "id": "sv-email-1-haiku",
+  "lang": "sv",
+  "genre": "email",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Svara en kund som fått fel storlek på sina löparskor (beställde 42, fick 44) och är irriterad eftersom hen behövde dem till ett lopp i helgen. Vi är en webbutik som heter Springlådan.",
+  "ref": "T010"
+ },
+ {
+  "id": "sv-email-1-opus",
+  "lang": "sv",
+  "genre": "email",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Svara en kund som fått fel storlek på sina löparskor (beställde 42, fick 44) och är irriterad eftersom hen behövde dem till ett lopp i helgen. Vi är en webbutik som heter Springlådan.",
+  "ref": "T011"
+ },
+ {
+  "id": "sv-email-1-sonnet",
+  "lang": "sv",
+  "genre": "email",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Svara en kund som fått fel storlek på sina löparskor (beställde 42, fick 44) och är irriterad eftersom hen behövde dem till ett lopp i helgen. Vi är en webbutik som heter Springlådan.",
+  "ref": "T012"
+ },
+ {
+  "id": "en-essay-1-haiku",
+  "lang": "en",
+  "genre": "essay",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write a high school argumentative essay on whether phones should be banned in schools.",
+  "ref": "T013"
+ },
+ {
+  "id": "en-essay-1-opus",
+  "lang": "en",
+  "genre": "essay",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write a high school argumentative essay on whether phones should be banned in schools.",
+  "ref": "T014"
+ },
+ {
+  "id": "en-essay-1-sonnet",
+  "lang": "en",
+  "genre": "essay",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write a high school argumentative essay on whether phones should be banned in schools.",
+  "ref": "T015"
+ },
+ {
+  "id": "sv-essay-1-haiku",
+  "lang": "sv",
+  "genre": "essay",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv en argumenterande text på gymnasienivå om huruvida mobiltelefoner borde förbjudas i skolan.",
+  "ref": "T016"
+ },
+ {
+  "id": "sv-essay-1-opus",
+  "lang": "sv",
+  "genre": "essay",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv en argumenterande text på gymnasienivå om huruvida mobiltelefoner borde förbjudas i skolan.",
+  "ref": "T017"
+ },
+ {
+  "id": "sv-essay-1-sonnet",
+  "lang": "sv",
+  "genre": "essay",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv en argumenterande text på gymnasienivå om huruvida mobiltelefoner borde förbjudas i skolan.",
+  "ref": "T018"
+ },
+ {
+  "id": "en-jobad-1-haiku",
+  "lang": "en",
+  "genre": "jobad",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write a job ad. We're hiring a backend developer (Python) for our team of 12 in Austin. Hybrid, full benefits.",
+  "ref": "T019"
+ },
+ {
+  "id": "en-jobad-1-opus",
+  "lang": "en",
+  "genre": "jobad",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write a job ad. We're hiring a backend developer (Python) for our team of 12 in Austin. Hybrid, full benefits.",
+  "ref": "T020"
+ },
+ {
+  "id": "en-jobad-1-sonnet",
+  "lang": "en",
+  "genre": "jobad",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write a job ad. We're hiring a backend developer (Python) for our team of 12 in Austin. Hybrid, full benefits.",
+  "ref": "T021"
+ },
+ {
+  "id": "sv-jobad-1-haiku",
+  "lang": "sv",
+  "genre": "jobad",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv en platsannons. Vi söker en backendutvecklare (Python) till vårt team på 12 personer i Malmö. Hybridjobb, kollektivavtal.",
+  "ref": "T022"
+ },
+ {
+  "id": "sv-jobad-1-opus",
+  "lang": "sv",
+  "genre": "jobad",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv en platsannons. Vi söker en backendutvecklare (Python) till vårt team på 12 personer i Malmö. Hybridjobb, kollektivavtal.",
+  "ref": "T023"
+ },
+ {
+  "id": "sv-jobad-1-sonnet",
+  "lang": "sv",
+  "genre": "jobad",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv en platsannons. Vi söker en backendutvecklare (Python) till vårt team på 12 personer i Malmö. Hybridjobb, kollektivavtal.",
+  "ref": "T024"
+ },
+ {
+  "id": "en-landing-1-haiku",
+  "lang": "en",
+  "genre": "landing",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write the homepage copy for Routewise, an app that helps small trucking companies plan routes and send digital delivery notes. Headline, intro and three sections on what it does.",
+  "ref": "T025"
+ },
+ {
+  "id": "en-landing-1-opus",
+  "lang": "en",
+  "genre": "landing",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write the homepage copy for Routewise, an app that helps small trucking companies plan routes and send digital delivery notes. Headline, intro and three sections on what it does.",
+  "ref": "T026"
+ },
+ {
+  "id": "en-landing-1-sonnet",
+  "lang": "en",
+  "genre": "landing",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write the homepage copy for Routewise, an app that helps small trucking companies plan routes and send digital delivery notes. Headline, intro and three sections on what it does.",
+  "ref": "T027"
+ },
+ {
+  "id": "sv-landing-1-haiku",
+  "lang": "sv",
+  "genre": "landing",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv texten till startsidan för Ruttfix, en app för små åkerier som planerar körningar och skickar fraktsedlar digitalt. Rubrik, ingress och tre avsnitt om vad appen gör.",
+  "ref": "T028"
+ },
+ {
+  "id": "sv-landing-1-opus",
+  "lang": "sv",
+  "genre": "landing",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv texten till startsidan för Ruttfix, en app för små åkerier som planerar körningar och skickar fraktsedlar digitalt. Rubrik, ingress och tre avsnitt om vad appen gör.",
+  "ref": "T029"
+ },
+ {
+  "id": "sv-landing-1-sonnet",
+  "lang": "sv",
+  "genre": "landing",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv texten till startsidan för Ruttfix, en app för små åkerier som planerar körningar och skickar fraktsedlar digitalt. Rubrik, ingress och tre avsnitt om vad appen gör.",
+  "ref": "T030"
+ },
+ {
+  "id": "en-linkedin-1-haiku",
+  "lang": "en",
+  "genre": "linkedin",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write a LinkedIn post announcing that I'm starting as CFO at Hallmark Construction on Monday after six years at Granite Peak Builders.",
+  "ref": "T031"
+ },
+ {
+  "id": "en-linkedin-1-opus",
+  "lang": "en",
+  "genre": "linkedin",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write a LinkedIn post announcing that I'm starting as CFO at Hallmark Construction on Monday after six years at Granite Peak Builders.",
+  "ref": "T032"
+ },
+ {
+  "id": "en-linkedin-1-sonnet",
+  "lang": "en",
+  "genre": "linkedin",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write a LinkedIn post announcing that I'm starting as CFO at Hallmark Construction on Monday after six years at Granite Peak Builders.",
+  "ref": "T033"
+ },
+ {
+  "id": "sv-linkedin-1-haiku",
+  "lang": "sv",
+  "genre": "linkedin",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv ett LinkedIn-inlägg om att jag börjar som ny ekonomichef på Hallström Bygg på måndag efter sex år på Granitberg Entreprenad.",
+  "ref": "T034"
+ },
+ {
+  "id": "sv-linkedin-1-opus",
+  "lang": "sv",
+  "genre": "linkedin",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv ett LinkedIn-inlägg om att jag börjar som ny ekonomichef på Hallström Bygg på måndag efter sex år på Granitberg Entreprenad.",
+  "ref": "T035"
+ },
+ {
+  "id": "sv-linkedin-1-sonnet",
+  "lang": "sv",
+  "genre": "linkedin",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv ett LinkedIn-inlägg om att jag börjar som ny ekonomichef på Hallström Bygg på måndag efter sex år på Granitberg Entreprenad.",
+  "ref": "T036"
+ },
+ {
+  "id": "en-memo-1-haiku",
+  "lang": "en",
+  "genre": "memo",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write an internal email to the team that the launch of the new customer portal is pushed two weeks to November 14 because the ERP integration isn't done.",
+  "ref": "T037"
+ },
+ {
+  "id": "en-memo-1-opus",
+  "lang": "en",
+  "genre": "memo",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write an internal email to the team that the launch of the new customer portal is pushed two weeks to November 14 because the ERP integration isn't done.",
+  "ref": "T038"
+ },
+ {
+  "id": "en-memo-1-sonnet",
+  "lang": "en",
+  "genre": "memo",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write an internal email to the team that the launch of the new customer portal is pushed two weeks to November 14 because the ERP integration isn't done.",
+  "ref": "T039"
+ },
+ {
+  "id": "sv-memo-1-haiku",
+  "lang": "sv",
+  "genre": "memo",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv ett internt mejl till teamet om att lanseringen av nya kundportalen skjuts upp två veckor till den 14 november eftersom integrationen mot affärssystemet inte är klar.",
+  "ref": "T040"
+ },
+ {
+  "id": "sv-memo-1-opus",
+  "lang": "sv",
+  "genre": "memo",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv ett internt mejl till teamet om att lanseringen av nya kundportalen skjuts upp två veckor till den 14 november eftersom integrationen mot affärssystemet inte är klar.",
+  "ref": "T041"
+ },
+ {
+  "id": "sv-memo-1-sonnet",
+  "lang": "sv",
+  "genre": "memo",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv ett internt mejl till teamet om att lanseringen av nya kundportalen skjuts upp två veckor till den 14 november eftersom integrationen mot affärssystemet inte är klar.",
+  "ref": "T042"
+ },
+ {
+  "id": "en-proposal-1-haiku",
+  "lang": "en",
+  "genre": "proposal",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write the executive summary for a proposal from our agency to the Lake Erie Anglers Association. They want a new website where members can log catches. Budget around $35,000, start in March.",
+  "ref": "T043"
+ },
+ {
+  "id": "en-proposal-1-opus",
+  "lang": "en",
+  "genre": "proposal",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write the executive summary for a proposal from our agency to the Lake Erie Anglers Association. They want a new website where members can log catches. Budget around $35,000, start in March.",
+  "ref": "T044"
+ },
+ {
+  "id": "en-proposal-1-sonnet",
+  "lang": "en",
+  "genre": "proposal",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write the executive summary for a proposal from our agency to the Lake Erie Anglers Association. They want a new website where members can log catches. Budget around $35,000, start in March.",
+  "ref": "T045"
+ },
+ {
+  "id": "sv-proposal-1-haiku",
+  "lang": "sv",
+  "genre": "proposal",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv sammanfattningen till en offert från vår byrå till Vätterns Fiskevårdsförbund. De vill ha en ny webbplats där medlemmar kan rapportera fångster. Budget runt 350 000 kr, start i mars.",
+  "ref": "T046"
+ },
+ {
+  "id": "sv-proposal-1-opus",
+  "lang": "sv",
+  "genre": "proposal",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv sammanfattningen till en offert från vår byrå till Vätterns Fiskevårdsförbund. De vill ha en ny webbplats där medlemmar kan rapportera fångster. Budget runt 350 000 kr, start i mars.",
+  "ref": "T047"
+ },
+ {
+  "id": "sv-proposal-1-sonnet",
+  "lang": "sv",
+  "genre": "proposal",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv sammanfattningen till en offert från vår byrå till Vätterns Fiskevårdsförbund. De vill ha en ny webbplats där medlemmar kan rapportera fångster. Budget runt 350 000 kr, start i mars.",
+  "ref": "T048"
+ },
+ {
+  "id": "en-quarterly-1-haiku",
+  "lang": "en",
+  "genre": "quarterly",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write the CEO letter for our Q3 interim report. We're Lindell Tools Inc., net sales up 8% to $41.2M, operating margin down from 9.1% to 7.4% due to higher steel prices. New plant in Mexico starts in January.",
+  "ref": "T049"
+ },
+ {
+  "id": "en-quarterly-1-opus",
+  "lang": "en",
+  "genre": "quarterly",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write the CEO letter for our Q3 interim report. We're Lindell Tools Inc., net sales up 8% to $41.2M, operating margin down from 9.1% to 7.4% due to higher steel prices. New plant in Mexico starts in January.",
+  "ref": "T050"
+ },
+ {
+  "id": "en-quarterly-1-sonnet",
+  "lang": "en",
+  "genre": "quarterly",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write the CEO letter for our Q3 interim report. We're Lindell Tools Inc., net sales up 8% to $41.2M, operating margin down from 9.1% to 7.4% due to higher steel prices. New plant in Mexico starts in January.",
+  "ref": "T051"
+ },
+ {
+  "id": "sv-quarterly-1-haiku",
+  "lang": "sv",
+  "genre": "quarterly",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv VD-ordet till delårsrapporten för tredje kvartalet. Vi är Lindqvist Verktyg AB, nettoomsättningen ökade 8 procent till 412 Mkr, rörelsemarginalen sjönk från 9,1 till 7,4 procent på grund av högre stålpriser. Ny fabrik i Polen startar i januari.",
+  "ref": "T052"
+ },
+ {
+  "id": "sv-quarterly-1-opus",
+  "lang": "sv",
+  "genre": "quarterly",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv VD-ordet till delårsrapporten för tredje kvartalet. Vi är Lindqvist Verktyg AB, nettoomsättningen ökade 8 procent till 412 Mkr, rörelsemarginalen sjönk från 9,1 till 7,4 procent på grund av högre stålpriser. Ny fabrik i Polen startar i januari.",
+  "ref": "T053"
+ },
+ {
+  "id": "sv-quarterly-1-sonnet",
+  "lang": "sv",
+  "genre": "quarterly",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv VD-ordet till delårsrapporten för tredje kvartalet. Vi är Lindqvist Verktyg AB, nettoomsättningen ökade 8 procent till 412 Mkr, rörelsemarginalen sjönk från 9,1 till 7,4 procent på grund av högre stålpriser. Ny fabrik i Polen startar i januari.",
+  "ref": "T054"
+ },
+ {
+  "id": "en-story-1-haiku",
+  "lang": "en",
+  "genre": "story",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Write a bedtime story for a five-year-old about a hedgehog who is afraid of the dark.",
+  "ref": "T055"
+ },
+ {
+  "id": "en-story-1-opus",
+  "lang": "en",
+  "genre": "story",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Write a bedtime story for a five-year-old about a hedgehog who is afraid of the dark.",
+  "ref": "T056"
+ },
+ {
+  "id": "en-story-1-sonnet",
+  "lang": "en",
+  "genre": "story",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Write a bedtime story for a five-year-old about a hedgehog who is afraid of the dark.",
+  "ref": "T057"
+ },
+ {
+  "id": "sv-story-1-haiku",
+  "lang": "sv",
+  "genre": "story",
+  "variant": 1,
+  "model": "haiku",
+  "prompt": "Skriv en godnattsaga för en femåring om en igelkott som är rädd för mörkret.",
+  "ref": "T058"
+ },
+ {
+  "id": "sv-story-1-opus",
+  "lang": "sv",
+  "genre": "story",
+  "variant": 1,
+  "model": "opus",
+  "prompt": "Skriv en godnattsaga för en femåring om en igelkott som är rädd för mörkret.",
+  "ref": "T059"
+ },
+ {
+  "id": "sv-story-1-sonnet",
+  "lang": "sv",
+  "genre": "story",
+  "variant": 1,
+  "model": "sonnet",
+  "prompt": "Skriv en godnattsaga för en femåring om en igelkott som är rädd för mörkret.",
+  "ref": "T060"
+ },
+ {
+  "id": "en-case-2-haiku",
+  "lang": "en",
+  "genre": "case",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Case study: we helped Ridgeview Dairy move their store orders from fax and phone to a web portal. Write it for our site.",
+  "ref": "T061"
+ },
+ {
+  "id": "en-case-2-opus",
+  "lang": "en",
+  "genre": "case",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Case study: we helped Ridgeview Dairy move their store orders from fax and phone to a web portal. Write it for our site.",
+  "ref": "T062"
+ },
+ {
+  "id": "en-case-2-sonnet",
+  "lang": "en",
+  "genre": "case",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Case study: we helped Ridgeview Dairy move their store orders from fax and phone to a web portal. Write it for our site.",
+  "ref": "T063"
+ },
+ {
+  "id": "sv-case-2-haiku",
+  "lang": "sv",
+  "genre": "case",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Kundcase: vi hjälpte Bergslagens Mejeri att flytta orderhanteringen mot butikerna från fax och telefon till en webbportal. Skriv det för vår webb.",
+  "ref": "T064"
+ },
+ {
+  "id": "sv-case-2-opus",
+  "lang": "sv",
+  "genre": "case",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Kundcase: vi hjälpte Bergslagens Mejeri att flytta orderhanteringen mot butikerna från fax och telefon till en webbportal. Skriv det för vår webb.",
+  "ref": "T065"
+ },
+ {
+  "id": "sv-case-2-sonnet",
+  "lang": "sv",
+  "genre": "case",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Kundcase: vi hjälpte Bergslagens Mejeri att flytta orderhanteringen mot butikerna från fax och telefon till en webbportal. Skriv det för vår webb.",
+  "ref": "T066"
+ },
+ {
+  "id": "en-email-2-haiku",
+  "lang": "en",
+  "genre": "email",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Write a reply to a customer complaining that their January electricity bill was twice the usual. Explain it's the cold snap and wholesale prices, and offer a payment plan.",
+  "ref": "T067"
+ },
+ {
+  "id": "en-email-2-opus",
+  "lang": "en",
+  "genre": "email",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Write a reply to a customer complaining that their January electricity bill was twice the usual. Explain it's the cold snap and wholesale prices, and offer a payment plan.",
+  "ref": "T068"
+ },
+ {
+  "id": "en-email-2-sonnet",
+  "lang": "en",
+  "genre": "email",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Write a reply to a customer complaining that their January electricity bill was twice the usual. Explain it's the cold snap and wholesale prices, and offer a payment plan.",
+  "ref": "T069"
+ },
+ {
+  "id": "sv-email-2-haiku",
+  "lang": "sv",
+  "genre": "email",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Skriv ett svar till en kund som klagar på att elräkningen för januari blev dubbelt så hög som vanligt. Förklara att det beror på kylan och spotpriset och erbjud delbetalning.",
+  "ref": "T070"
+ },
+ {
+  "id": "sv-email-2-opus",
+  "lang": "sv",
+  "genre": "email",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Skriv ett svar till en kund som klagar på att elräkningen för januari blev dubbelt så hög som vanligt. Förklara att det beror på kylan och spotpriset och erbjud delbetalning.",
+  "ref": "T071"
+ },
+ {
+  "id": "sv-email-2-sonnet",
+  "lang": "sv",
+  "genre": "email",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Skriv ett svar till en kund som klagar på att elräkningen för januari blev dubbelt så hög som vanligt. Förklara att det beror på kylan och spotpriset och erbjud delbetalning.",
+  "ref": "T072"
+ },
+ {
+  "id": "en-essay-2-haiku",
+  "lang": "en",
+  "genre": "essay",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Write an op-ed arguing that more people should bike to work in American cities.",
+  "ref": "T073"
+ },
+ {
+  "id": "en-essay-2-opus",
+  "lang": "en",
+  "genre": "essay",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Write an op-ed arguing that more people should bike to work in American cities.",
+  "ref": "T074"
+ },
+ {
+  "id": "en-essay-2-sonnet",
+  "lang": "en",
+  "genre": "essay",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Write an op-ed arguing that more people should bike to work in American cities.",
+  "ref": "T075"
+ },
+ {
+  "id": "sv-essay-2-haiku",
+  "lang": "sv",
+  "genre": "essay",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Skriv en debattartikel om att fler borde cykla till jobbet i svenska städer.",
+  "ref": "T076"
+ },
+ {
+  "id": "sv-essay-2-opus",
+  "lang": "sv",
+  "genre": "essay",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Skriv en debattartikel om att fler borde cykla till jobbet i svenska städer.",
+  "ref": "T077"
+ },
+ {
+  "id": "sv-essay-2-sonnet",
+  "lang": "sv",
+  "genre": "essay",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Skriv en debattartikel om att fler borde cykla till jobbet i svenska städer.",
+  "ref": "T078"
+ },
+ {
+  "id": "en-jobad-2-haiku",
+  "lang": "en",
+  "genre": "jobad",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Write a job posting for a night-shift CNA at a nursing home in Columbus, 30 hours a week.",
+  "ref": "T079"
+ },
+ {
+  "id": "en-jobad-2-opus",
+  "lang": "en",
+  "genre": "jobad",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Write a job posting for a night-shift CNA at a nursing home in Columbus, 30 hours a week.",
+  "ref": "T080"
+ },
+ {
+  "id": "en-jobad-2-sonnet",
+  "lang": "en",
+  "genre": "jobad",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Write a job posting for a night-shift CNA at a nursing home in Columbus, 30 hours a week.",
+  "ref": "T081"
+ },
+ {
+  "id": "sv-jobad-2-haiku",
+  "lang": "sv",
+  "genre": "jobad",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Skriv en jobbannons för en undersköterska till ett äldreboende i Örebro, natt, 75 %.",
+  "ref": "T082"
+ },
+ {
+  "id": "sv-jobad-2-opus",
+  "lang": "sv",
+  "genre": "jobad",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Skriv en jobbannons för en undersköterska till ett äldreboende i Örebro, natt, 75 %.",
+  "ref": "T083"
+ },
+ {
+  "id": "sv-jobad-2-sonnet",
+  "lang": "sv",
+  "genre": "jobad",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Skriv en jobbannons för en undersköterska till ett äldreboende i Örebro, natt, 75 %.",
+  "ref": "T084"
+ },
+ {
+  "id": "en-landing-2-haiku",
+  "lang": "en",
+  "genre": "landing",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "We're launching Crumb Club, a weekly sourdough subscription from local bakeries in Portland, delivered Saturday mornings. Can you write the landing page copy?",
+  "ref": "T085"
+ },
+ {
+  "id": "en-landing-2-opus",
+  "lang": "en",
+  "genre": "landing",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "We're launching Crumb Club, a weekly sourdough subscription from local bakeries in Portland, delivered Saturday mornings. Can you write the landing page copy?",
+  "ref": "T086"
+ },
+ {
+  "id": "en-landing-2-sonnet",
+  "lang": "en",
+  "genre": "landing",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "We're launching Crumb Club, a weekly sourdough subscription from local bakeries in Portland, delivered Saturday mornings. Can you write the landing page copy?",
+  "ref": "T087"
+ },
+ {
+  "id": "sv-landing-2-haiku",
+  "lang": "sv",
+  "genre": "landing",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Vi lanserar Brödkorgen, en prenumeration på surdegsbröd från lokala bagerier i Göteborg som levereras på lördagsmorgonen. Kan du skriva copy till landningssidan?",
+  "ref": "T088"
+ },
+ {
+  "id": "sv-landing-2-opus",
+  "lang": "sv",
+  "genre": "landing",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Vi lanserar Brödkorgen, en prenumeration på surdegsbröd från lokala bagerier i Göteborg som levereras på lördagsmorgonen. Kan du skriva copy till landningssidan?",
+  "ref": "T089"
+ },
+ {
+  "id": "sv-landing-2-sonnet",
+  "lang": "sv",
+  "genre": "landing",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Vi lanserar Brödkorgen, en prenumeration på surdegsbröd från lokala bagerier i Göteborg som levereras på lördagsmorgonen. Kan du skriva copy till landningssidan?",
+  "ref": "T090"
+ },
+ {
+  "id": "en-linkedin-2-haiku",
+  "lang": "en",
+  "genre": "linkedin",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Write a LinkedIn post for our company (Northlight Data, 40 people in Leeds) about passing our ISO 27001 certification. Make it engaging.",
+  "ref": "T091"
+ },
+ {
+  "id": "en-linkedin-2-opus",
+  "lang": "en",
+  "genre": "linkedin",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Write a LinkedIn post for our company (Northlight Data, 40 people in Leeds) about passing our ISO 27001 certification. Make it engaging.",
+  "ref": "T092"
+ },
+ {
+  "id": "en-linkedin-2-sonnet",
+  "lang": "en",
+  "genre": "linkedin",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Write a LinkedIn post for our company (Northlight Data, 40 people in Leeds) about passing our ISO 27001 certification. Make it engaging.",
+  "ref": "T093"
+ },
+ {
+  "id": "sv-linkedin-2-haiku",
+  "lang": "sv",
+  "genre": "linkedin",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Gör ett LinkedIn-inlägg för vårt företag (Norrsken Data, 40 anställda i Umeå) om att vi just klarat ISO 27001-certifieringen. Gärna lite engagerande.",
+  "ref": "T094"
+ },
+ {
+  "id": "sv-linkedin-2-opus",
+  "lang": "sv",
+  "genre": "linkedin",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Gör ett LinkedIn-inlägg för vårt företag (Norrsken Data, 40 anställda i Umeå) om att vi just klarat ISO 27001-certifieringen. Gärna lite engagerande.",
+  "ref": "T095"
+ },
+ {
+  "id": "sv-linkedin-2-sonnet",
+  "lang": "sv",
+  "genre": "linkedin",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Gör ett LinkedIn-inlägg för vårt företag (Norrsken Data, 40 anställda i Umeå) om att vi just klarat ISO 27001-certifieringen. Gärna lite engagerande.",
+  "ref": "T096"
+ },
+ {
+  "id": "en-memo-2-haiku",
+  "lang": "en",
+  "genre": "memo",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Write a short status update to the leadership team on the new warehouse system project: 70% done, a month behind, budget on track.",
+  "ref": "T097"
+ },
+ {
+  "id": "en-memo-2-opus",
+  "lang": "en",
+  "genre": "memo",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Write a short status update to the leadership team on the new warehouse system project: 70% done, a month behind, budget on track.",
+  "ref": "T098"
+ },
+ {
+  "id": "en-memo-2-sonnet",
+  "lang": "en",
+  "genre": "memo",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Write a short status update to the leadership team on the new warehouse system project: 70% done, a month behind, budget on track.",
+  "ref": "T099"
+ },
+ {
+  "id": "sv-memo-2-haiku",
+  "lang": "sv",
+  "genre": "memo",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Skriv en kort statusuppdatering till ledningsgruppen om projektet med det nya lagersystemet: 70 % klart, en månad försenat, budgeten håller.",
+  "ref": "T100"
+ },
+ {
+  "id": "sv-memo-2-opus",
+  "lang": "sv",
+  "genre": "memo",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Skriv en kort statusuppdatering till ledningsgruppen om projektet med det nya lagersystemet: 70 % klart, en månad försenat, budgeten håller.",
+  "ref": "T101"
+ },
+ {
+  "id": "sv-memo-2-sonnet",
+  "lang": "sv",
+  "genre": "memo",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Skriv en kort statusuppdatering till ledningsgruppen om projektet med det nya lagersystemet: 70 % klart, en månad försenat, budgeten håller.",
+  "ref": "T102"
+ },
+ {
+  "id": "en-proposal-2-haiku",
+  "lang": "en",
+  "genre": "proposal",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Help me write the intro to a proposal to the City of Burlington's IT department: we'd build a prototype for online booking of community rooms. Four weeks, two people.",
+  "ref": "T103"
+ },
+ {
+  "id": "en-proposal-2-opus",
+  "lang": "en",
+  "genre": "proposal",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Help me write the intro to a proposal to the City of Burlington's IT department: we'd build a prototype for online booking of community rooms. Four weeks, two people.",
+  "ref": "T104"
+ },
+ {
+  "id": "en-proposal-2-sonnet",
+  "lang": "en",
+  "genre": "proposal",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Help me write the intro to a proposal to the City of Burlington's IT department: we'd build a prototype for online booking of community rooms. Four weeks, two people.",
+  "ref": "T105"
+ },
+ {
+  "id": "sv-proposal-2-haiku",
+  "lang": "sv",
+  "genre": "proposal",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Hjälp mig skriva inledningen till ett förslag till IT-avdelningen på Kalmar kommun om att vi tar fram en prototyp för digital bokning av lokaler. Fyra veckor, två personer.",
+  "ref": "T106"
+ },
+ {
+  "id": "sv-proposal-2-opus",
+  "lang": "sv",
+  "genre": "proposal",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Hjälp mig skriva inledningen till ett förslag till IT-avdelningen på Kalmar kommun om att vi tar fram en prototyp för digital bokning av lokaler. Fyra veckor, två personer.",
+  "ref": "T107"
+ },
+ {
+  "id": "sv-proposal-2-sonnet",
+  "lang": "sv",
+  "genre": "proposal",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Hjälp mig skriva inledningen till ett förslag till IT-avdelningen på Kalmar kommun om att vi tar fram en prototyp för digital bokning av lokaler. Fyra veckor, två personer.",
+  "ref": "T108"
+ },
+ {
+  "id": "en-quarterly-2-haiku",
+  "lang": "en",
+  "genre": "quarterly",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Write the CEO statement for Q2 for Sunridge Properties. Rental income $18.6M ($17.1M), funds from operations $6.4M ($7.0M) mainly due to higher interest rates, occupancy 94.2%. We sold two buildings in Dayton.",
+  "ref": "T109"
+ },
+ {
+  "id": "en-quarterly-2-opus",
+  "lang": "en",
+  "genre": "quarterly",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Write the CEO statement for Q2 for Sunridge Properties. Rental income $18.6M ($17.1M), funds from operations $6.4M ($7.0M) mainly due to higher interest rates, occupancy 94.2%. We sold two buildings in Dayton.",
+  "ref": "T110"
+ },
+ {
+  "id": "en-quarterly-2-sonnet",
+  "lang": "en",
+  "genre": "quarterly",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Write the CEO statement for Q2 for Sunridge Properties. Rental income $18.6M ($17.1M), funds from operations $6.4M ($7.0M) mainly due to higher interest rates, occupancy 94.2%. We sold two buildings in Dayton.",
+  "ref": "T111"
+ },
+ {
+  "id": "sv-quarterly-2-haiku",
+  "lang": "sv",
+  "genre": "quarterly",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Skriv ett VD-ord för Q2 för Solbacka Fastigheter. Hyresintäkter 186 Mkr (171), förvaltningsresultat 64 Mkr (70) främst pga högre räntor, uthyrningsgrad 94,2 %. Vi har sålt två fastigheter i Borlänge.",
+  "ref": "T112"
+ },
+ {
+  "id": "sv-quarterly-2-opus",
+  "lang": "sv",
+  "genre": "quarterly",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Skriv ett VD-ord för Q2 för Solbacka Fastigheter. Hyresintäkter 186 Mkr (171), förvaltningsresultat 64 Mkr (70) främst pga högre räntor, uthyrningsgrad 94,2 %. Vi har sålt två fastigheter i Borlänge.",
+  "ref": "T113"
+ },
+ {
+  "id": "sv-quarterly-2-sonnet",
+  "lang": "sv",
+  "genre": "quarterly",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Skriv ett VD-ord för Q2 för Solbacka Fastigheter. Hyresintäkter 186 Mkr (171), förvaltningsresultat 64 Mkr (70) främst pga högre räntor, uthyrningsgrad 94,2 %. Vi har sålt två fastigheter i Borlänge.",
+  "ref": "T114"
+ },
+ {
+  "id": "en-story-2-haiku",
+  "lang": "en",
+  "genre": "story",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Can you write a short story about a girl who finds a talking stone in the woods behind her grandma's house?",
+  "ref": "T115"
+ },
+ {
+  "id": "en-story-2-opus",
+  "lang": "en",
+  "genre": "story",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Can you write a short story about a girl who finds a talking stone in the woods behind her grandma's house?",
+  "ref": "T116"
+ },
+ {
+  "id": "en-story-2-sonnet",
+  "lang": "en",
+  "genre": "story",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Can you write a short story about a girl who finds a talking stone in the woods behind her grandma's house?",
+  "ref": "T117"
+ },
+ {
+  "id": "sv-story-2-haiku",
+  "lang": "sv",
+  "genre": "story",
+  "variant": 2,
+  "model": "haiku",
+  "prompt": "Kan du skriva en kort saga om en flicka som hittar en talande sten i skogen bakom farmors hus?",
+  "ref": "T118"
+ },
+ {
+  "id": "sv-story-2-opus",
+  "lang": "sv",
+  "genre": "story",
+  "variant": 2,
+  "model": "opus",
+  "prompt": "Kan du skriva en kort saga om en flicka som hittar en talande sten i skogen bakom farmors hus?",
+  "ref": "T119"
+ },
+ {
+  "id": "sv-story-2-sonnet",
+  "lang": "sv",
+  "genre": "story",
+  "variant": 2,
+  "model": "sonnet",
+  "prompt": "Kan du skriva en kort saga om en flicka som hittar en talande sten i skogen bakom farmors hus?",
+  "ref": "T120"
+ }
+]

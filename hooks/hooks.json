@@ -1,0 +1,29 @@
+{
+  "description": "anti-slop, off until ANTI_SLOP_HOOKS=on or a .anti-slop-on file in the project (when off, Python is not started): blocks the first visual write until anti-slop-design is loaded, and runs the design and copy linters on UI files, generator scripts and newly generated PPTX, DOCX, XLSX and PDF",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "case \"${ANTI_SLOP_HOOKS:-}\" in on|On|ON|1|true|yes) ;; *) [ -f \"${CLAUDE_PROJECT_DIR:-.}/.anti-slop-on\" ] || exit 0 ;; esac; PY=$(command -v python3 || command -v python) || exit 0; \"$PY\" \"${CLAUDE_PLUGIN_ROOT}/hooks/anti_slop_gate.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "case \"${ANTI_SLOP_HOOKS:-}\" in on|On|ON|1|true|yes) ;; *) [ -f \"${CLAUDE_PROJECT_DIR:-.}/.anti-slop-on\" ] || exit 0 ;; esac; PY=$(command -v python3 || command -v python) || exit 0; \"$PY\" \"${CLAUDE_PLUGIN_ROOT}/hooks/anti_slop_lint.py\"",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

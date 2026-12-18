@@ -1,0 +1,14 @@
+# Cloned source repositories, for reference only (see README, Updating from the sources)
+sources/
+# Output and cache
+build/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+# Copy corpus: the human texts, other models' texts and generated output stay local
+tools/copy-corpus/human/
+tools/copy-corpus/extra/
+tools/copy-corpus/ai/
+tools/copy-corpus/ai-tom/
+tools/copy-corpus/out/

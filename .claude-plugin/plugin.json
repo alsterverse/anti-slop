@@ -1,0 +1,24 @@
+{
+  "name": "anti-slop",
+  "version": "1.0.0",
+  "description": "Alster's anti-slop: three skills that make visual work look designed and English and Swedish text sound written, not AI-generated. anti-slop-design covers web, apps, decks, documents, PDF, spreadsheets and graphics; anti-slop-copy covers what English text says in any medium, and anti-slop-copy-sv the same for Swedish. Each has its own floor, craft rules, linter and review, with optional hooks, off until switched on, that gate and lint visual work",
+  "author": {
+    "name": "Tom Murray",
+    "url": "https://github.com/Tommurray44"
+  },
+  "homepage": "https://github.com/alsterverse/anti-slop",
+  "repository": "https://github.com/alsterverse/anti-slop",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": [
+    "design",
+    "anti-slop",
+    "ui",
+    "decks",
+    "documents",
+    "pdf",
+    "lint",
+    "writing",
+    "copy",
+    "swedish"
+  ]
+}

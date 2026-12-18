@@ -1,0 +1,7 @@
+:root {
+  --color-bg: #f7f4ee; --color-ink: #1f1b16; --color-ink-secondary: #5e554a;
+  --color-accent: #b4532a; --color-on-accent: #ffffff; --color-line: rgb(31 27 22 / 0.08);
+  --font-ui: "Figtree", sans-serif;
+}
+html, body { overflow-x: clip; background: var(--color-bg); color: var(--color-ink); font-family: var(--font-ui); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }

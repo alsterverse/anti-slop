@@ -1,0 +1,5 @@
+.card { transition: all .3s; box-shadow: 0 0 24px rgba(139, 92, 246, .6); }
+.label { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; }
+.title { font-weight: 900; background: linear-gradient(90deg, #7c3aed, #2563eb); }
+@keyframes grow { from { width: 0 } to { width: 100% } }
+body { overflow: hidden; }

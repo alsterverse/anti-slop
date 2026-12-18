@@ -1,0 +1,962 @@
+[
+ {
+  "file": "case-sv-1.txt",
+  "source": "https://web.archive.org/web/2019id_/https://www.valtech.com/sv-se/case/apoteket/",
+  "date": "2019",
+  "genre": "case",
+  "lang": "sv",
+  "kind": "Client case page, Valtech (digital agency), Apoteket e-commerce, Swedish",
+  "words": 529,
+  "sha256": "3721ec5571f650c1ccbded50e77e0bce04938bc88918966da033817ef894e82d"
+ },
+ {
+  "file": "case-sv-2.txt",
+  "source": "https://web.archive.org/web/2019id_/https://www.valtech.com/sv-se/case/cancerfonden/",
+  "date": "2020",
+  "genre": "case",
+  "lang": "sv",
+  "kind": "Client case page, Valtech (digital agency), Cancerfonden, Swedish",
+  "words": 233,
+  "sha256": "a2f4c0fd3833cb1ee90e8e4c57db9d4875fd05aa3f15b79531ab7a819746c24b"
+ },
+ {
+  "file": "email-en-1.txt",
+  "source": "http://web.archive.org/web/2018id_/https://consumerist.com/2013/06/25/staples-accuses-me-of-passing-fake-coupon-sends-50-apology-gift-card/",
+  "date": "2013",
+  "genre": "email",
+  "lang": "en",
+  "kind": "District manager's apology reply to a customer complaint about Staples, published by Consumerist",
+  "words": 138,
+  "sha256": "a0fdfc2cd58c5b0bd2400145285d842c48322cb7072618c4682d00d166867559"
+ },
+ {
+  "file": "email-en-2.txt",
+  "source": "http://web.archive.org/web/2018id_/https://consumerist.com/2015/08/26/sephoras-offering-to-customers-upset-about-epic-rewards-50-gift-codes/",
+  "date": "2015",
+  "genre": "email",
+  "lang": "en",
+  "kind": "Sephora's email to customers who complained about the Epic Rewards promotion",
+  "words": 312,
+  "sha256": "b5fcd451f53ff4e1ac92aa02d6b6b2f20f3a90dc97c6d565ddc55e12c6d84322"
+ },
+ {
+  "file": "email-en-3.txt",
+  "source": "https://brickset.com/article/13885/january-cock-up-at-shop-lego-com-lego-responds",
+  "date": "2015",
+  "genre": "email",
+  "lang": "en",
+  "kind": "LEGO customer service email replying to a complaint about the January 2015 web shop launch, published by Brickset",
+  "words": 153,
+  "sha256": "3f689cd741a8798ca81935f4aab4b6d5668c155c133f67442d199847bb550144"
+ },
+ {
+  "file": "essay-en-1.txt",
+  "source": "https://stanforddaily.com/2018/09/24/op-ed-education-in-a-post-truth-era/",
+  "date": "2018-09-24",
+  "genre": "essay",
+  "lang": "en",
+  "kind": "Student op-ed in The Stanford Daily on free speech in the classroom",
+  "words": 613,
+  "sha256": "b6eab3dae8ca265ba34b6c72921d01743f9a0357c0ed084398da8c3fc0d89bd9"
+ },
+ {
+  "file": "essay-en-2.txt",
+  "source": "https://thecrimson.com/column/other/article/2018/12/7/younus-rejecting-harvards-aristocracy",
+  "date": "2018-12-07",
+  "genre": "essay",
+  "lang": "en",
+  "kind": "Student opinion column in The Harvard Crimson answering a New York Times column",
+  "words": 1028,
+  "sha256": "523bd978833e67cb733dc21ba79b88ac77d53ed9e73f4ad0cbfb690cd29fa364"
+ },
+ {
+  "file": "essay-en-3.txt",
+  "source": "https://thecrimson.com/column/oddity/article/2019/3/13/sundaram-provoking-thought-not-people",
+  "date": "2019-03-13",
+  "genre": "essay",
+  "lang": "en",
+  "kind": "Student opinion column in The Harvard Crimson on provocation in public debate",
+  "words": 627,
+  "sha256": "8877b681b5e31eb61fe85dc84ee142e67f7287c1dc010ea3b2e288b31c65d325"
+ },
+ {
+  "file": "essay-en-4.txt",
+  "source": "https://nashuproar.org/26381/opinion/expression-and-suppression/",
+  "date": "2019-10-30",
+  "genre": "essay",
+  "lang": "en",
+  "kind": "High school newspaper op-ed on global media censorship",
+  "words": 760,
+  "sha256": "861485f74d12756a91dd7d6407ff19717fc9700530f94b909b082ba7efd2f0c3"
+ },
+ {
+  "file": "essay-en-5.txt",
+  "source": "https://sites.google.com/ddsd40.org/highlander/opinions/yes-fox-news-should-be-allowed-to-exist",
+  "date": "2021-01",
+  "genre": "essay",
+  "lang": "en",
+  "kind": "High school newspaper op-ed arguing Fox News should be allowed to exist",
+  "words": 1037,
+  "sha256": "fb2c7ed5c3b4ab0c96713d5afa205ef357c012770327e2c5d54198b81d6b3b5b"
+ },
+ {
+  "file": "essay-en-6.txt",
+  "source": "https://understandingproficiency.wested.org/wp-content/uploads/2015/11/Gr11_Con_Unscored_Samples.pdf",
+  "date": "2015",
+  "genre": "essay",
+  "lang": "en",
+  "kind": "Grade 11 student argumentative response (sample C) on required personal finance classes",
+  "words": 328,
+  "sha256": "9afa6188da83a3cb96e64a5a722ce58cd48a24c9723e2c485ce215b7f4a7c81b"
+ },
+ {
+  "file": "essay-sv-1.txt",
+  "source": "https://www.ifn.se/media/vqjn5tkq/2015-sahlgren-kritikerna-missf%C3%B6rst%C3%A5r-argumentet-f%C3%B6rlaga.pdf",
+  "date": "2015-05-04",
+  "genre": "essay",
+  "lang": "sv",
+  "kind": "Debate reply in Dagens Nyheter, by a Swedish education researcher, on Finnish school results",
+  "words": 592,
+  "sha256": "1fb88616a1ad92d8044c78cdd8330394022bed69738ac4e24b77fa807d0660ad"
+ },
+ {
+  "file": "essay-sv-2.txt",
+  "source": "https://www.ifn.se/media/nppfpz4o/2017-enkvist-henrekson-ingvar-w%C3%A5llgren-synen-p%C3%A5-kunskap-%C3%A4r-skolans-st%C3%B6rsta-problem.pdf",
+  "date": "2017-08-20",
+  "genre": "essay",
+  "lang": "sv",
+  "kind": "Debate article in Svenska Dagbladet, by four Swedish academics, on the view of knowledge in schools",
+  "words": 860,
+  "sha256": "5733402b9d3e766a82aa80d263dcb1eab7e7c5327e52824de20f1ecfb7261f75"
+ },
+ {
+  "file": "essay-sv-3.txt",
+  "source": "https://www.hhs.se/news/sse/2019/lars-strannegard-i-dn-kulturdebatt-idag--den-klassiska-bildningstanken-maste-uppvarderas/",
+  "date": "2019-01-21",
+  "genre": "essay",
+  "lang": "sv",
+  "kind": "DN Kultur debate article by a university rector on bildning, first part of the text as reposted by his school",
+  "words": 679,
+  "sha256": "2ade768c3cefd72e76877b49a58e63083ed7568d3f1674881c4594d4b23c9df6"
+ },
+ {
+  "file": "essay-sv-4.txt",
+  "source": "https://www.uu.se/institution/pedagogik-didaktik-och-utbildningssociologi/forskning/pedagogik/pedagogik-med-inriktning-mot-specialpedagogik-ps-gruppen/claes-nilholms-blogg/2017/privatspanare-i-skolans-varld",
+  "date": "2017-10-16",
+  "genre": "essay",
+  "lang": "sv",
+  "kind": "Argumentative blog essay by a Swedish professor of education on who may speak about schools",
+  "words": 1164,
+  "sha256": "52e39e450ce6065e67d2f0774fcc413c0695fdf45d4ad56a77c06e816d3f2358"
+ },
+ {
+  "file": "jobad-en-1.txt",
+  "source": "https://signalvnoise.com/svn3/basecamp-is-hiring-a-senior-programmer/",
+  "date": "2019-06",
+  "genre": "jobad",
+  "lang": "en",
+  "kind": "Senior Programmer job post, software company Basecamp",
+  "words": 1502,
+  "sha256": "2ac21745aa356aa080fff80596008a48fe1ccecd6cb2b10cb604e0317ccd1251"
+ },
+ {
+  "file": "jobad-en-2.txt",
+  "source": "https://signalvnoise.com/svn3/were-hiring-a-director-of-operations/",
+  "date": "2019-05",
+  "genre": "jobad",
+  "lang": "en",
+  "kind": "Director of Operations job post, software company Basecamp",
+  "words": 1362,
+  "sha256": "d81d53d0f0c003ab3093c69c130a2ae79d857274252eb977eb7d28e9f55be73a"
+ },
+ {
+  "file": "jobad-en-3.txt",
+  "source": "https://medium.com/invisible-hiring/were-hiring-designers-91d444f26869",
+  "date": "2018-02-06",
+  "genre": "jobad",
+  "lang": "en",
+  "kind": "Designer job post, process automation startup, Medium",
+  "words": 581,
+  "sha256": "f696c154668023ce97230575794844fc506a071862572f95b144c811dc596829"
+ },
+ {
+  "file": "jobad-en-4.txt",
+  "source": "https://medium.com/names-faces/were-hiring-a-designer-14cc02bdf242",
+  "date": "2018-10-02",
+  "genre": "jobad",
+  "lang": "en",
+  "kind": "Designer job post, Y Combinator startup, Medium",
+  "words": 749,
+  "sha256": "66456a7b522d876bf7facb01cbc58e0dc7b6e751e0dc302a989e7a080174ec55"
+ },
+ {
+  "file": "jobad-en-5.txt",
+  "source": "https://vakanser.se/jobb/product+designer+31",
+  "date": "2018-03-02",
+  "genre": "jobad",
+  "lang": "en",
+  "kind": "Product designer job ad, Swedish SaaS recruiting-software company, Stockholm",
+  "words": 286,
+  "sha256": "6907e23fa2155c1056f58ee4c16bd2108c069f7b63345c64a84e8b88c7277aee"
+ },
+ {
+  "file": "jobad-en-6.txt",
+  "source": "https://webbjobb.io/jobb/36573/node-js-fullstack-developers-and-front-end-designer",
+  "date": "2016-08-24",
+  "genre": "jobad",
+  "lang": "en",
+  "kind": "Developer and designer job ad, Swedish invoicing software company, Stockholm",
+  "words": 509,
+  "sha256": "6e08b7e727ad1940acc59ee551adf365ce145be3af68d82cba8841ac6f7b942f"
+ },
+ {
+  "file": "jobad-sv-1.txt",
+  "source": "https://upphandling24.se/karriar/platsannons/upphandlare-till-uppsala-kommun-skolfastigheter-ab/",
+  "date": "2019-12",
+  "genre": "jobad",
+  "lang": "sv",
+  "kind": "Job ad, procurement officer, municipal property company in Uppsala",
+  "words": 441,
+  "sha256": "1679f3628dfac557b8e1aa43a3d2b2912225c6e1ee277cc23b1c26ef0b86866e"
+ },
+ {
+  "file": "jobad-sv-2.txt",
+  "source": "https://upphandling24.se/karriar/platsannons/taby-kommun-rekryterar-upphandlare/",
+  "date": "2019-05",
+  "genre": "jobad",
+  "lang": "sv",
+  "kind": "Job ad, procurement officer, Täby municipality",
+  "words": 469,
+  "sha256": "a8e9972d003f412470c7436709a6df12708b2c167bed8d061e2a12f85034b2d0"
+ },
+ {
+  "file": "jobad-sv-3.txt",
+  "source": "https://vakanser.se/jobb/farmaceut+till+lakemedelsenheten+hudiksvall/",
+  "date": "2018-04-24",
+  "genre": "jobad",
+  "lang": "sv",
+  "kind": "Job ad, pharmacist, Region Gävleborg",
+  "words": 576,
+  "sha256": "339da091c30b024183bf0e629d2b55e69dc16db196586bfa744e93d9d4554162"
+ },
+ {
+  "file": "jobad-sv-4.txt",
+  "source": "https://vakanser.se/jobb/kock+sokes+till+viksjoskolan/",
+  "date": "2018-05-02",
+  "genre": "jobad",
+  "lang": "sv",
+  "kind": "Job ad, cook at a municipal school, Järfälla",
+  "words": 365,
+  "sha256": "a1a8764767d3f049e90ec955a14a1f9e05f3cbb42101da2688a361da1020f1ef"
+ },
+ {
+  "file": "jobad-sv-5.txt",
+  "source": "https://www.ledigajobbisundsvall.se/foretag/sundsvalls-kommun-stadsbyggnadskontoret",
+  "date": "2019-06",
+  "genre": "jobad",
+  "lang": "sv",
+  "kind": "Job ad, traffic administrator, Sundsvall municipality",
+  "words": 188,
+  "sha256": "269c098e7e099eed0fff29c8555fd1e402547741d572bf3ec10b4ba388fa46f4"
+ },
+ {
+  "file": "jobad-sv-6.txt",
+  "source": "https://thebeachtravels.wordpress.com/blog/",
+  "date": "2019-03-14",
+  "genre": "jobad",
+  "lang": "sv",
+  "kind": "Job ad on the company blog, project manager at a beach volleyball event company",
+  "words": 299,
+  "sha256": "c3d2c7f263be4ffc3ebd288f4a060e960cb35d0973897461bb37548e3dba3d2e"
+ },
+ {
+  "file": "landing-en-1.txt",
+  "source": "http://web.archive.org/web/2016id_/https://basecamp.com/",
+  "date": "2016",
+  "genre": "landing",
+  "lang": "en",
+  "kind": "Home page of Basecamp 3 with a founder letter, a US project management software company",
+  "words": 246,
+  "sha256": "2eed4227656d4189d5a4d12167fcaa75a3c8dd23eb83e6eba9eb0e5717240a94"
+ },
+ {
+  "file": "landing-en-2.txt",
+  "source": "http://web.archive.org/web/2015id_/https://buffer.com/",
+  "date": "2015",
+  "genre": "landing",
+  "lang": "en",
+  "kind": "Home page of Buffer, a social media scheduling service",
+  "words": 361,
+  "sha256": "289f0403ee370d687c3ff09e08073500cc1ba7f5994d8c99aadbfe258da041ab"
+ },
+ {
+  "file": "landing-en-3.txt",
+  "source": "http://web.archive.org/web/2016id_/https://todoist.com/",
+  "date": "2016",
+  "genre": "landing",
+  "lang": "en",
+  "kind": "Home page of Todoist, a task management app",
+  "words": 247,
+  "sha256": "f9929b1810cb9eaf6f8d88ba6da71c9ac1ebed97ce9df2d9687510b298e6da31"
+ },
+ {
+  "file": "landing-en-4.txt",
+  "source": "http://web.archive.org/web/2015id_/https://gumroad.com/",
+  "date": "2015",
+  "genre": "landing",
+  "lang": "en",
+  "kind": "Home page of Gumroad, a service for creators selling directly to customers",
+  "words": 322,
+  "sha256": "8221cb51481a3c333efc9b41465ac0780dc595c80debef6901e1f3cd2dd70225"
+ },
+ {
+  "file": "landing-en-5.txt",
+  "source": "http://web.archive.org/web/2016id_/https://www.hotjar.com/",
+  "date": "2016",
+  "genre": "landing",
+  "lang": "en",
+  "kind": "Home page of Hotjar, a web analytics and feedback tool",
+  "words": 201,
+  "sha256": "2487004b714bfc34305ed3a0defd2b04905aca3baaeb92fe345436853ec11fd4"
+ },
+ {
+  "file": "landing-en-6.txt",
+  "source": "http://web.archive.org/web/2016id_/https://www.pipedrive.com/",
+  "date": "2016",
+  "genre": "landing",
+  "lang": "en",
+  "kind": "Home page of Pipedrive, a sales CRM for small teams",
+  "words": 189,
+  "sha256": "5457d64f003206b297815500bddf35bd20bd022e83c2eb836e4dba0589cea01b"
+ },
+ {
+  "file": "landing-sv-1.txt",
+  "source": "http://web.archive.org/web/2017id_/https://www.loopia.se/",
+  "date": "2017",
+  "genre": "landing",
+  "lang": "sv",
+  "kind": "Startsida för Loopia, en svensk webbhotell- och domänleverantör",
+  "words": 315,
+  "sha256": "909119d306d742643bb6c9ec6207f1e78edb932849c6beafbd1f5c9984fda033"
+ },
+ {
+  "file": "landing-sv-2.txt",
+  "source": "http://web.archive.org/web/2018id_/https://www.wint.se/",
+  "date": "2018",
+  "genre": "landing",
+  "lang": "sv",
+  "kind": "Startsida för Wint, en svensk app för bokföring och ekonomi i små bolag",
+  "words": 350,
+  "sha256": "a4d59c59fe76646b72c629e4b018e8f54755246984a9d850544da4878344dbf3"
+ },
+ {
+  "file": "landing-sv-3.txt",
+  "source": "http://web.archive.org/web/2018id_/https://www.klarna.com/se/",
+  "date": "2018",
+  "genre": "landing",
+  "lang": "sv",
+  "kind": "Startsida för Klarna Sverige, betaltjänst",
+  "words": 166,
+  "sha256": "31f93bd88923cbecb84435da291b37e03a5bbc06f0b42fc21704526ec81827bd"
+ },
+ {
+  "file": "landing-sv-4.txt",
+  "source": "http://web.archive.org/web/2017id_/https://www.kivra.se/",
+  "date": "2017",
+  "genre": "landing",
+  "lang": "sv",
+  "kind": "Startsida för Kivra, en svensk digital brevlåda",
+  "words": 190,
+  "sha256": "cecc2991112894b6e00ac3852b974e2a4a0836d68c70ac4b7888e218023cf9b2"
+ },
+ {
+  "file": "landing-sv-5.txt",
+  "source": "http://web.archive.org/web/2017id_/https://www.storytel.com/se/sv/",
+  "date": "2017",
+  "genre": "landing",
+  "lang": "sv",
+  "kind": "Startsida för Storytel Sverige, en prenumerationstjänst för ljudböcker",
+  "words": 111,
+  "sha256": "0afb8a755a8fede7a9ed1af88c5e17355b6c38a55e8233ec3ab513ada926deb4"
+ },
+ {
+  "file": "landing-sv-6.txt",
+  "source": "http://web.archive.org/web/2018id_/https://www.mynewsdesk.com/se",
+  "date": "2018",
+  "genre": "landing",
+  "lang": "sv",
+  "kind": "Startsida för Mynewsdesk Sverige, ett verktyg för pressmeddelanden och digital PR",
+  "words": 145,
+  "sha256": "ea867743bf413634c2a2aaf2a5272ad4abfc308f06a6d824ac7b61b3e67eccee"
+ },
+ {
+  "file": "linkedin-en-1.txt",
+  "source": "https://auth0.com/blog/auth0-achieves-iso-27001-certification/",
+  "date": "2018-07-31",
+  "genre": "linkedin",
+  "lang": "en",
+  "kind": "press release on company blog, ISO 27001 certification, Auth0",
+  "words": 244,
+  "sha256": "67222ed9c5b53c0c37b380b0697a02e97301832866794705e2c8fce188e4fde7"
+ },
+ {
+  "file": "linkedin-en-2.txt",
+  "source": "https://aiven.io/press/aiven-commits-to-information-security-with-iso27001-certification",
+  "date": "2018-06-04",
+  "genre": "linkedin",
+  "lang": "en",
+  "kind": "press release, ISO 27001 certification, Aiven",
+  "words": 177,
+  "sha256": "20482eadf6a2e0e25e3e673fe3f498059493117fa79fa34f3efd6386439028f5"
+ },
+ {
+  "file": "linkedin-en-3.txt",
+  "source": "https://prnewswire.com/news-releases/happeo-further-expands-enterprise-offering-by-announcing-iso-27001-certification-300853362.html",
+  "date": "2019-05-21",
+  "genre": "linkedin",
+  "lang": "en",
+  "kind": "press release, ISO 27001 certification, Happeo",
+  "words": 198,
+  "sha256": "5ed6a18eb3d3fea8c698fc03ebec89d6d253564559a20d802c3dce0866f51d98"
+ },
+ {
+  "file": "linkedin-en-4.txt",
+  "source": "https://www.appdirect.com/about/press/releases/appdirect-appoints-a-chief-financial-officer",
+  "date": "2017-08-22",
+  "genre": "linkedin",
+  "lang": "en",
+  "kind": "press release, new CFO appointed, AppDirect",
+  "words": 252,
+  "sha256": "1a9facbb212d5bf78c4979a85a8cd1c2936ae61ab2eda427ab23f78a3b5acd1c"
+ },
+ {
+  "file": "linkedin-en-5.txt",
+  "source": "https://zscaler.com/press/zscaler-appoints-remo-canessa-chief-financial-officer",
+  "date": "2017-02-10",
+  "genre": "linkedin",
+  "lang": "en",
+  "kind": "press release, new CFO appointed, Zscaler",
+  "words": 268,
+  "sha256": "d2d77d0e6a80d5453ead132e812ca371f8586acef2a9e975975d897995f21098"
+ },
+ {
+  "file": "linkedin-en-6.txt",
+  "source": "https://www.nordea.com/en/press/2018-02-06/nordea-appoints-christopher-rees-group-cfo",
+  "date": "2018-02-06",
+  "genre": "linkedin",
+  "lang": "en",
+  "kind": "press release, new Group CFO appointed, Nordea",
+  "words": 325,
+  "sha256": "96c2c8887926c0d0fa5805f38ce4d0c6caac2a493f01a030dde365bbe15d069d"
+ },
+ {
+  "file": "linkedin-sv-1.txt",
+  "source": "https://www.mynewsdesk.com/se/pulsen/pressreleases/pulsen-production-blir-iso-certifierade-2891124",
+  "date": "2019-06-27",
+  "genre": "linkedin",
+  "lang": "sv",
+  "kind": "press release, ISO certification, Pulsen Production, Swedish IT services",
+  "words": 398,
+  "sha256": "1147457fb370e40893a0df5d88b451a4b8c26b218f81c1529db7afc3484c4d95"
+ },
+ {
+  "file": "linkedin-sv-2.txt",
+  "source": "https://www.mynewsdesk.com/se/inac-batterier/pressreleases/inac-batteribolaget-aer-iso-9001-och-iso-14001-1524595",
+  "date": "2016-08-18",
+  "genre": "linkedin",
+  "lang": "sv",
+  "kind": "press release, ISO 9001 and 14001 certification, Swedish battery distributor",
+  "words": 106,
+  "sha256": "529e91fbca39fc9a9e6dcf07bd6848e040515c57e26cbac6792a680e481c8939"
+ },
+ {
+  "file": "linkedin-sv-3.txt",
+  "source": "https://www.mynewsdesk.com/se/elitfonster/pressreleases/inwido-sverige-investerar-i-hoejd-kvalitet-och-saekerhet-genom-iso-certifiering-1878686",
+  "date": "2017-03-27",
+  "genre": "linkedin",
+  "lang": "sv",
+  "kind": "press release, ISO certification, Inwido Sverige",
+  "words": 216,
+  "sha256": "3439c30e1504583025037474661e73a5337829e459ba42898f1fcbc22a96942d"
+ },
+ {
+  "file": "linkedin-sv-4.txt",
+  "source": "https://www.mynewsdesk.com/se/marginalen/pressreleases/jan-arpi-aer-ny-finanschef-i-marginalen-bank-1208543",
+  "date": "2015-08-28",
+  "genre": "linkedin",
+  "lang": "sv",
+  "kind": "press release, new CFO appointed, Marginalen Bank",
+  "words": 271,
+  "sha256": "bf0769ce459eee339b62ac041921cf6c3520b1369507640637b61d6facf57454"
+ },
+ {
+  "file": "linkedin-sv-5.txt",
+  "source": "https://www.mynewsdesk.com/se/foodora-punkt-se/pressreleases/foodora-vaexer-med-vass-finanschef-3111103",
+  "date": "2021-06-22",
+  "genre": "linkedin",
+  "lang": "sv",
+  "kind": "press release, new CFO appointed, foodora Sweden",
+  "words": 194,
+  "sha256": "79b5be9c04f97ad8bb9f6fe5e180c8ef7afc7d29ed307d3bc02ca17184c0b3e4"
+ },
+ {
+  "file": "linkedin-sv-6.txt",
+  "source": "https://www.mynewsdesk.com/se/mk-marknadskommunikation/pressreleases/sbcert-ackrediterade-foer-certifiering-mot-iso-27001-2328571",
+  "date": "2017-12-12",
+  "genre": "linkedin",
+  "lang": "sv",
+  "kind": "press release, accreditation milestone for ISO 27001 certification, Sbcert",
+  "words": 265,
+  "sha256": "454149c7eefe6fbf7880794978f52cf90dec7d5cdcd784d125f294dff02bd148"
+ },
+ {
+  "file": "memo-en-1.txt",
+  "source": "https://westlinnoregon.gov/sites/default/files/fileattachments/city_manager/page/40281/city_manager_memo_to_city_council_2019-08-22.pdf",
+  "date": "August 22, 2019",
+  "genre": "memo",
+  "lang": "en",
+  "kind": "city manager's weekly report memo to city council, West Linn Oregon",
+  "words": 487,
+  "sha256": "b038cdb67c3b1429667714a6d6b30ad3a78787553a39e001f3971719c48cc39e"
+ },
+ {
+  "file": "memo-en-2.txt",
+  "source": "https://westlinnoregon.gov/sites/default/files/fileattachments/city_manager/page/39251/city_manager_memo_to_city_council_2019-07-04.pdf",
+  "date": "July 4, 2019",
+  "genre": "memo",
+  "lang": "en",
+  "kind": "city manager's weekly report memo to city council, West Linn Oregon",
+  "words": 249,
+  "sha256": "9601fa67591af575c5e2967f5575e233ebfa79d1364bcdb0f53ffb59e43b047e"
+ },
+ {
+  "file": "memo-en-3.txt",
+  "source": "https://public.destinyhosted.com/scherdocs/2021/CC/20210713_256/1253_07-13-21%20Council%20Update%20on%20in-progress%20projects.pdf",
+  "date": "July 13, 2021",
+  "genre": "memo",
+  "lang": "en",
+  "kind": "city manager's monthly update memo to city council on major projects, Schertz Texas",
+  "words": 410,
+  "sha256": "78a94fe465cba54d06475b025899fef0fe8df2758119524124ad40b593c83817"
+ },
+ {
+  "file": "memo-en-4.txt",
+  "source": "https://www.cityofmlt.com/ArchiveCenter/ViewFile/Item/3468",
+  "date": "June 16, 2017",
+  "genre": "memo",
+  "lang": "en",
+  "kind": "city manager's weekly report to the city council, Mountlake Terrace Washington",
+  "words": 541,
+  "sha256": "74f5a1da173d575dc73773561ccf1403d72a3e07295b62f2615dc62fa61e833e"
+ },
+ {
+  "file": "memo-en-5.txt",
+  "source": "https://www.cityofmlt.com/Archive/ViewFile/Item/3474",
+  "date": "July 7, 2017",
+  "genre": "memo",
+  "lang": "en",
+  "kind": "city manager's weekly report to the city council, Mountlake Terrace Washington",
+  "words": 451,
+  "sha256": "3e3f7bd0493c00289b74582069a38239918f7a47b4198b1ec602bdf47c46f782"
+ },
+ {
+  "file": "memo-en-6.txt",
+  "source": "https://dallascityhall.com/government/citymanager/Documents/FY18-19%20Memos/Census-2020_Memo_083019.pdf",
+  "date": "August 30, 2019",
+  "genre": "memo",
+  "lang": "en",
+  "kind": "city manager's office memo to city council on Census 2020 outreach, Dallas",
+  "words": 509,
+  "sha256": "51e3a28111f582adc9481bdbfac5241b4dfbd4201cbcd9da72c536a4b5c42914"
+ },
+ {
+  "file": "memo-sv-1.txt",
+  "source": "https://handlingar.nacka.se/handlingar/Kommunstyrelsen/2015/2015-09-28/25_L%C3%A4gesrapport_projektet_Konsten_att_skapa_stad/25b_L%C3%A4gesrapport_Konsten_att_skapa_stad_tjskr.pdf",
+  "date": "2015-09-03",
+  "genre": "memo",
+  "lang": "sv",
+  "kind": "tjänsteskrivelse, lägesrapport from a project, Nacka kommun",
+  "words": 456,
+  "sha256": "5723477820ccdc8be3aadbbd9f27a19de4edcf7e037b0a1fa81d2f7d5f5a2554"
+ },
+ {
+  "file": "memo-sv-2.txt",
+  "source": "https://kalmar.se/download/18.4696bc851672f4a08e83e7/1542898893889/04-projekt-och-byggenhet.pdf",
+  "date": "2018-11-20",
+  "genre": "memo",
+  "lang": "sv",
+  "kind": "tjänsteskrivelse proposing a new project and building unit, Kalmar kommun",
+  "words": 347,
+  "sha256": "c124e1f1abc1ca82aa904d8aab18af81dcdb179c892b02fa8b3b596dca0154df"
+ },
+ {
+  "file": "memo-sv-3.txt",
+  "source": "https://kalmar.se/download/18.7e17e35116a2393536214e/1555580979156/06-uppfoljning-handlingsplaner-program-2019.pdf",
+  "date": "2019-04-10",
+  "genre": "memo",
+  "lang": "sv",
+  "kind": "tjänsteskrivelse on follow-up of action plans and programmes, Kalmar kommun",
+  "words": 256,
+  "sha256": "8f47d06a59cc187139957e8474b4e264814ba2bc6a6c4b1b9d16068d8f7a4643"
+ },
+ {
+  "file": "memo-sv-4.txt",
+  "source": "https://handlingar.nacka.se/Handlingar/Kommunstyrelsens_stadsutvecklingsutskott/2016/2016-10-04/04_Rapportering_uppf%C3%B6ljning_stadsbyggnadsprojekten_okt_2016/04a_lagesrapport_3_20161004_tjskr_1_1.pdf",
+  "date": "2016-09-23",
+  "genre": "memo",
+  "lang": "sv",
+  "kind": "tjänsteskrivelse, status report on urban development projects, Nacka kommun",
+  "words": 385,
+  "sha256": "16223f08eb0614eda0f2813994159ef6909d2e1f5c6376d08d52314e0f88c033"
+ },
+ {
+  "file": "memo-sv-5.txt",
+  "source": "https://www.uppsala.se/contentassets/cafef0f6377e404a94048063b5b96b8f/4.-prioritering-av-samhallsbyggnadsprojekt---plan-for-projektstarter-2021-2023.pdf",
+  "date": "2021-05-18",
+  "genre": "memo",
+  "lang": "sv",
+  "kind": "tjänsteskrivelse on prioritising urban development projects, Uppsala kommun",
+  "words": 516,
+  "sha256": "7cbf2d44d5f7446318a5f76eb98edd4792bfd0c87d0697182f1defb240e21e07"
+ },
+ {
+  "file": "memo-sv-6.txt",
+  "source": "https://goteborg.se/wps/PA_Pabolagshandlingar/file?id=15604",
+  "date": "2018-11-23",
+  "genre": "memo",
+  "lang": "sv",
+  "kind": "CEO report to the board (vd-rapport), a municipal development company, Göteborg",
+  "words": 910,
+  "sha256": "8e9ef15fab2821ede4b56ca7698734ce065c7963121ef34b6f2cee24a1e97254"
+ },
+ {
+  "file": "proposal-en-1.txt",
+  "source": "https://public.destinyhosted.com/sanludocs/2015/CCSM/20150729_36/125_San%20Luis%20AZ%20Police%20Chief%20Proposal%20Novak%20Consulting%20Group.pdf",
+  "date": "2015-06-22",
+  "genre": "proposal",
+  "lang": "en",
+  "kind": "Cover letter of a consultant's executive search proposal to a US city (Novak Consulting Group)",
+  "words": 258,
+  "sha256": "f0a2712347bdc448d74d7fd3287b94e1fd59066bcceb35dc86bc5a9edabc16b3"
+ },
+ {
+  "file": "proposal-en-2.txt",
+  "source": "https://public.destinyhosted.com/fortpdocs/2015/CCREG/20151116_259/2220_Baenziger%20Proposal.pdf",
+  "date": "2015-11-04",
+  "genre": "proposal",
+  "lang": "en",
+  "kind": "Transmittal letter of an executive search firm's proposal to a US city (City Attorney recruitment)",
+  "words": 331,
+  "sha256": "5228d9114e1c9f38416da3dae359e818850810af864eb5a03c735828b0dcbbd4"
+ },
+ {
+  "file": "proposal-en-3.txt",
+  "source": "https://www.athertonca.gov/DocumentCenter/View/9070/ITEM-21",
+  "date": "2021-06-16",
+  "genre": "proposal",
+  "lang": "en",
+  "kind": "Cover letter of a sole consultant's proposal attached to a US town council staff report",
+  "words": 239,
+  "sha256": "acceb23c8b82097b23d297367c862bc64e22e5418a1aeaa011c47a84aa77feca"
+ },
+ {
+  "file": "proposal-en-4.txt",
+  "source": "https://mpia.hcpss.org/sites/default/files/2019-06/Cooperative%20Strategies%20Response%20REDACTED.pdf",
+  "date": "2019-04-19",
+  "genre": "proposal",
+  "lang": "en",
+  "kind": "Executive summary of a consulting firm's proposal to a US school district (boundary planning)",
+  "words": 381,
+  "sha256": "0b7f935e539d4d706e5ad8844388b31eac1b9078085e6dbe0bb4c3ca96aaec04"
+ },
+ {
+  "file": "proposal-en-5.txt",
+  "source": "https://public.destinyhosted.com/ramsedocs/2017/CCWS/20170627_9339/7638_CivicPlus%20Proposal%20Ramsey%2C%20MN%20%284-26-17%29.pdf",
+  "date": "2017-04-26",
+  "genre": "proposal",
+  "lang": "en",
+  "kind": "Cover letter of a web vendor's website redesign proposal to a US city (CivicPlus)",
+  "words": 411,
+  "sha256": "f71cf359d0b5459b3972908990cbbb3287c948c48b0b0161d25e082a4d14f7d8"
+ },
+ {
+  "file": "proposal-en-6.txt",
+  "source": "https://www.lccmr.mn.gov/proposals/2018/original/173-e.pdf",
+  "date": "2017-07-29",
+  "genre": "proposal",
+  "lang": "en",
+  "kind": "Project statement of a nonprofit's grant proposal to a US state trust fund (Minnesota ENRTF 2018)",
+  "words": 607,
+  "sha256": "1f590e56997236be19910808e4e6d91ad09d3184d1f612ed4f631194ecadbdb4"
+ },
+ {
+  "file": "proposal-sv-1.txt",
+  "source": "https://www.miun.se/globalassets/forskning/center-och-institut/fscn/samverkan-sundsvall/halsoframjande-kommunikation-pa-en-arbetsplats.pdf",
+  "date": "2017-01-23",
+  "genre": "proposal",
+  "lang": "sv",
+  "kind": "Summary of a study application from a Swedish university to a municipality (förstudie, 500 000 kr)",
+  "words": 287,
+  "sha256": "d8abb8bbf4798a208a07e5e1507dd374d969693ebbc1d73a54653a70e9d2a1e2"
+ },
+ {
+  "file": "proposal-sv-2.txt",
+  "source": "https://www.slu.se/contentassets/eb15755f7a7644949abf47adbe87aace/hrs4rprojektplan_final_sv.pdf",
+  "date": "2020-10-14",
+  "genre": "proposal",
+  "lang": "sv",
+  "kind": "Background section of a project plan, Swedish university (HRS4R application)",
+  "words": 182,
+  "sha256": "7dbfdfba188e650ebe9e30f908a3c38393595ca716951e70265fc19f541a8a0a"
+ },
+ {
+  "file": "proposal-sv-3.txt",
+  "source": "https://www.vgregion.se/contentassets/837f64c345c34ad382f3bc7e98e75e5d/psi-forstudie-oppna-data-rapport2019-02.pdf",
+  "date": "2019-02-08",
+  "genre": "proposal",
+  "lang": "sv",
+  "kind": "Summary of a consultant's pre-study report (Knowit) for a Swedish regional council on open data",
+  "words": 364,
+  "sha256": "d2cb8f21beee1a5ee192a8f5b01798b75224a20fac9ba0d1f087dac845a1092d"
+ },
+ {
+  "file": "proposal-sv-4.txt",
+  "source": "https://utveckling.regionorebrolan.se/contentassets/f8ced3edf8444025b08651b09c50140b/delrapport-1-forstudie-regional-testbadd-200610.pdf",
+  "date": "2020-06-10",
+  "genre": "proposal",
+  "lang": "sv",
+  "kind": "Introduction to a consultant's pre-study report (Sweco) for a Swedish region",
+  "words": 605,
+  "sha256": "ac34ed5f485b5d4c3d594d16e6feb3cd25bdec8447aefa6d24c76dba4de7e192"
+ },
+ {
+  "file": "proposal-sv-5.txt",
+  "source": "https://www.miun.se/siteassets/forskning/center-och-institut/fscn/samverkan-sundsvall/forstudie_avfallshantering_f.pdf",
+  "date": "2017-05-19",
+  "genre": "proposal",
+  "lang": "sv",
+  "kind": "Summary of a pre-study application from a Swedish university to a municipality (400 000 kr)",
+  "words": 149,
+  "sha256": "bec75dd36399ea606ffefe71a8a3b57c714bb35e363ab99e93e008fb1faeb8cf"
+ },
+ {
+  "file": "proposal-sv-6.txt",
+  "source": "https://www.sodertalje.se/globalassets/politiska-dokument/enhorna-kommundelsnamnd/2018-sammantradeshandlingar/2018-03-05/arende-14.pdf",
+  "date": "2017-11-20",
+  "genre": "proposal",
+  "lang": "sv",
+  "kind": "Summary of a municipal pre-study report (bokbuss), Swedish municipality",
+  "words": 367,
+  "sha256": "6824286f9512a3ee1b7b9d7ea91296a95e32f20781c5df3afee0afd82fcf1154"
+ },
+ {
+  "file": "quarterly-en-1.txt",
+  "source": "https://www.einpresswire.com/article/502045417/ceapro-inc-reports-2019-third-quarter-financial-results-and-operational-highlights",
+  "date": "2019-11-13",
+  "genre": "quarterly",
+  "lang": "en",
+  "kind": "CEO comment, Q3 2019 results release, Ceapro, Canadian biotech",
+  "words": 152,
+  "sha256": "345a581789f2b8077a5af3362e8aed643ae46a36277194d7515ce7b55a437dbf"
+ },
+ {
+  "file": "quarterly-en-2.txt",
+  "source": "https://www.einpresswire.com/article/501524990/houston-wire-cable-company-reports-results-for-the-quarter-ended-september-30-2019",
+  "date": "2019-11-07",
+  "genre": "quarterly",
+  "lang": "en",
+  "kind": "CEO comment, Q3 2019 results release, Houston Wire and Cable",
+  "words": 104,
+  "sha256": "303ff4de48d1a3d8968cc4589390a475314d7e9ca0892e6249f1426b2cb5df30"
+ },
+ {
+  "file": "quarterly-en-3.txt",
+  "source": "https://www.newswire.ca/news-releases/pivot-technology-solutions-inc-reports-third-quarter-2019-results-and-declares-quarterly-dividend-880212298.html",
+  "date": "2019-11-13",
+  "genre": "quarterly",
+  "lang": "en",
+  "kind": "CEO management commentary, Q3 2019 results release, Pivot Technology Solutions",
+  "words": 148,
+  "sha256": "8ae752ff517dc41fd77e4bae0720b8b44a3023587cd12ef88b2087d8909dc375"
+ },
+ {
+  "file": "quarterly-en-4.txt",
+  "source": "https://newswire.ca/news-releases/geodrill-delivers-significantly-improved-third-quarter-2019-comparative-financial-results-888642909.html",
+  "date": "2019-11-12",
+  "genre": "quarterly",
+  "lang": "en",
+  "kind": "CEO comment, Q3 2019 results release, Geodrill drilling company",
+  "words": 96,
+  "sha256": "fcb06a17beeb60626ce1648a3036511793f4814dea799b8d43c5fb31ca75da3c"
+ },
+ {
+  "file": "quarterly-en-5.txt",
+  "source": "https://www.finning.com/en_GB/company/news-events/corporate-news/201911051941258032019.html",
+  "date": "2019-11-05",
+  "genre": "quarterly",
+  "lang": "en",
+  "kind": "CEO comment, Q3 2019 results release, Finning",
+  "words": 85,
+  "sha256": "28152fd01bbf9fd1d5f6d10b16029c0fae9f1af4e682dfb2db152446b90d1570"
+ },
+ {
+  "file": "quarterly-en-6.txt",
+  "source": "https://www.smithmicro.com/press-releases/2018/03/14/smith-micro-reports-fourth-quarter-and-fiscal-year-2017-financial-results/",
+  "date": "2018-03-14",
+  "genre": "quarterly",
+  "lang": "en",
+  "kind": "CEO comment, Q4 and FY2017 results release, Smith Micro Software",
+  "words": 113,
+  "sha256": "3f4aaf3de43b36b1208110a4ec923eaa65cfab4c9fb09d65a9a679c049893016"
+ },
+ {
+  "file": "quarterly-sv-1.txt",
+  "source": "https://fagerhultgroup.com/files/Main/1781/2940550/fagerhult-delarsrapport-januari-september-2019.pdf",
+  "date": "2019-10",
+  "genre": "quarterly",
+  "lang": "sv",
+  "kind": "Kommentarer av koncernchef, delårsrapport jan-sep 2019, Fagerhult",
+  "words": 281,
+  "sha256": "213473f025147ab7374184ea938affa96c24e4042fe383cb06c8d4ec6780e654"
+ },
+ {
+  "file": "quarterly-sv-2.txt",
+  "source": "https://swedfund.se/media/ty3f0frz/swedfund-delarsrapport-april-juni_2018.pdf",
+  "date": "2018-08",
+  "genre": "quarterly",
+  "lang": "sv",
+  "kind": "VD har ordet, delårsrapport april-juni 2018, Swedfund (statligt utvecklingsfinansiär)",
+  "words": 415,
+  "sha256": "f2f2b65d3358a534b717d08626d9ea3cb9e72872625204c3a19a0a4a7be52279"
+ },
+ {
+  "file": "quarterly-sv-3.txt",
+  "source": "https://cdn.bequoted.com/media/1/ece58ef0-e9b5-4851-b879-16aa8e85e87b/Absolent_Delarsrapport_Q3_2018.pdf",
+  "date": "2018-11",
+  "genre": "quarterly",
+  "lang": "sv",
+  "kind": "Kommentar från VD, delårsrapport Q3 2018, Absolent Group (industriföretag)",
+  "words": 377,
+  "sha256": "2e7321fccac4a00b14c864bea1ae24325dfbe9e7a53833e2655987c61bbb679a"
+ },
+ {
+  "file": "quarterly-sv-4.txt",
+  "source": "https://cdn.bequoted.com/media/1/5c3d95bb-9018-41de-8a49-c5855708247c/Absolent_Group_Delarsrapport_Q2_2018.pdf",
+  "date": "2018-08",
+  "genre": "quarterly",
+  "lang": "sv",
+  "kind": "Kommentar från VD, delårsrapport Q2 2018, Absolent Group (industriföretag)",
+  "words": 378,
+  "sha256": "833e06a0f872219a07bef76bdede4b4e8af1d63c53a7c36bb20779731556dbc1"
+ },
+ {
+  "file": "quarterly-sv-5.txt",
+  "source": "https://www.placera.se/pressmeddelanden/kvartalsrapport-2-januari-juni-2017-2017-08-15",
+  "date": "2017-08-15",
+  "genre": "quarterly",
+  "lang": "sv",
+  "kind": "Meddelande från VD, delårsrapport Q2 2017, Nordic Waterproofing",
+  "words": 667,
+  "sha256": "5836e785a2668c08c3b560ecdcd19465eab6b402d74dc5583212201b9b5a1a14"
+ },
+ {
+  "file": "quarterly-sv-6.txt",
+  "source": "https://www.nwg.se/globalassets/reports/kvartalsrapporter/sv/2016/nwg-q3-2016-swe",
+  "date": "2016-11",
+  "genre": "quarterly",
+  "lang": "sv",
+  "kind": "VD har ordet, delårsrapport Q3 2016, New Wave Group (kläder och profilprodukter)",
+  "words": 242,
+  "sha256": "735d09380d7c7b9620eab4ab7d3285fc415ce5f3dd9cca4bf2923563396c06c6"
+ },
+ {
+  "file": "story-en-1.txt",
+  "source": "https://www.gutenberg.org/cache/epub/14838/pg14838-images.html",
+  "date": "1902",
+  "genre": "story",
+  "lang": "en",
+  "kind": "children's picture-book tale, The Tale of Peter Rabbit, Beatrix Potter",
+  "words": 948,
+  "sha256": "0e052aed0ba1c959cc240bd6183e6b3a4013b31ac45d2f76616b438bb403341c"
+ },
+ {
+  "file": "story-en-2.txt",
+  "source": "https://www.gutenberg.org/cache/epub/14872/pg14872-images.html",
+  "date": "1903",
+  "genre": "story",
+  "lang": "en",
+  "kind": "children's picture-book tale, The Tale of Squirrel Nutkin, Beatrix Potter",
+  "words": 1202,
+  "sha256": "49822e1bea583014ec0ac62f7bc8b86b7e5a63290a00c21c4cbc95d3ce31aae2"
+ },
+ {
+  "file": "story-en-3.txt",
+  "source": "https://www.gutenberg.org/cache/epub/2781/pg2781-images.html",
+  "date": "1902",
+  "genre": "story",
+  "lang": "en",
+  "kind": "Just So Story, How the Camel Got His Hump, Rudyard Kipling",
+  "words": 860,
+  "sha256": "a8a5272e4dfa66c1e4564b70b7ef463c6bff0e338d668701c3f8d098166b6853"
+ },
+ {
+  "file": "story-en-4.txt",
+  "source": "https://www.gutenberg.org/cache/epub/2781/pg2781-images.html",
+  "date": "1902",
+  "genre": "story",
+  "lang": "en",
+  "kind": "Just So Story, The Elephant's Child, Rudyard Kipling",
+  "words": 2412,
+  "sha256": "6962aee68a69568cb92d412c88849fe6eaceb485c122238788e53907ce4f0cc0"
+ },
+ {
+  "file": "story-en-5.txt",
+  "source": "https://www.gutenberg.org/cache/epub/14958/pg14958-images.html",
+  "date": "1920",
+  "genre": "story",
+  "lang": "en",
+  "kind": "animal story Why Peter Rabbit Cannot Fold His Hands, Thornton W. Burgess, Mother West Wind Why Stories",
+  "words": 1428,
+  "sha256": "7826224ab11352bda8852de5696993d32743ec95d359e920fa95921f82a0838c"
+ },
+ {
+  "file": "story-en-6.txt",
+  "source": "https://www.gutenberg.org/cache/epub/67098/pg67098-images.html",
+  "date": "1926",
+  "genre": "story",
+  "lang": "en",
+  "kind": "Winnie-the-Pooh chapter I, A. A. Milne",
+  "words": 2178,
+  "sha256": "8d6e520adf80f7cb36633c638d0e13075b75eb725057f0f0dbc913a3674bb717"
+ },
+ {
+  "file": "story-sv-1.txt",
+  "source": "https://www.gutenberg.org/cache/epub/54184/pg54184-images.html",
+  "date": "1918",
+  "genre": "story",
+  "lang": "sv",
+  "kind": "fairy tale by Alfred Smedberg in the children's Christmas annual Snövit",
+  "words": 2585,
+  "sha256": "fa91faa716d7a076a59e89940b22c5f76e1648617ee7093746e7e52edeea89a2"
+ },
+ {
+  "file": "story-sv-2.txt",
+  "source": "https://www.gutenberg.org/cache/epub/54184/pg54184-images.html",
+  "date": "1918",
+  "genre": "story",
+  "lang": "sv",
+  "kind": "Christmas story for children by Gewe in the annual Snövit",
+  "words": 1337,
+  "sha256": "c449b93df8e704207427facdbc1e90c78c67edcd48e3b566fbb1c3ecc77dcbb4"
+ },
+ {
+  "file": "story-sv-3.txt",
+  "source": "https://www.gutenberg.org/cache/epub/54184/pg54184-images.html",
+  "date": "1918",
+  "genre": "story",
+  "lang": "sv",
+  "kind": "children's story by Helfrid Sjögren in the annual Snövit",
+  "words": 470,
+  "sha256": "ff8ea054a3a1bdc408e6f81edea8820aee8e7ee221222191486387a6d53631cc"
+ }
+]
