@@ -190,6 +190,12 @@ def text_nodes(src: str, ext: str):
             yield m.start(2), value
 
 
+def quoted(text: str, m) -> bool:
+    """The match stands alone inside quotation marks: a word being mentioned, not used."""
+    marks = "\"'" + chr(0x201C) + chr(0x201D) + chr(0x2018) + chr(0x2019) + chr(0xAB) + chr(0xBB)
+    return 0 < m.start() and m.end() < len(text) and text[m.start() - 1] in marks and text[m.end()] in marks
+
+
 def word_findings(text: str, context: str):
     """Checks on one unit of text (a paragraph, a line, a text node). Returns (tier, check, message, fix)."""
     out = []
@@ -197,6 +203,8 @@ def word_findings(text: str, context: str):
     if re.search(r"(?<![\w-])magic(?![\w-])(?!\s+link)", text, re.I):
         out.append(("REFLEX", "hype", "Hype word \"magic\"", "Say what the thing actually does, with its own nouns"))
     for h in HYPE_RE.finditer(text):
+        if quoted(text, h):
+            continue
         out.append(("REFLEX", "hype", f"Hype word \"{h.group(0)}\"", "Say what the thing actually does, with its own nouns"))
     if context != "cell text" and re.search(r"(?<=[\w)])!(?=\s|$|[\"'])", text):
         out.append(("REFLEX", "exclamation", f"Exclamation mark in {context}: \"{short}\"", "A plain statement; waive it for a client whose style uses them"))

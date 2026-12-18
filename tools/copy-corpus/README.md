@@ -108,6 +108,18 @@ A third round, 2026-12-17, aimed at CEO letters and case studies, where the gap 
 
 The CEO letters now beat the control: they turn the margin into kronor, say what the figures mean and what the next quarter depends on. The cases improved but stay below a control that invents a dozen facts per case. The claims that came back are small and of one kind: reasoning true of the industry written as a fact about the company, or a typical scene written as an event at the client. A line in the genre reference saying so was tried on four more texts and changed nothing (4 claims before and after), so it was removed; the fresh-context reviewer is where such claims are caught.
 
+## Loans that should stay loans
+
+A research swarm, 2026-12-18, in `loanwords/`: 24 agents, one per working-life domain plus two skeptics, proposed 449 pairs of an English word Swedes write as it is and the Swedish rendering a careful writer or a model would choose. A script counted every term in Språkbanken's Korp per register (forums, job ads from 2024, newspapers from 2024, SOU) in batched count queries, checked against single-term counts with no difference on 85 terms. Verifiers struck pairs where the count measured another sense (stand-up is comedy, MVP is sport, runway is fashion), a probe of 48 short texts on Haiku, Sonnet and Opus showed which renderings Claude actually writes, and an Opus skeptic struck the rest that did not hold. 15 pairs remain, in `config/loanwords-sv.json`, as the WARN `translated-loan` in copycheck_sv.
+
+| | Job ads 2024 | SOU |
+| --- | --- | --- |
+| `deadline` against `tidsfrist` | 7 211 against 312 | 10 against 3 788 |
+| `open source` against `öppen källkod` | 1 461 against 84 | 0 against 0 |
+| `agenda` against `dagordning` | 2 800 against 161 | 992 against 1 452 |
+
+Claude wrote a Swedish rendering from the list in 4 of the 48 probe texts (`öppen källkod` twice, `dagordning`, `säkerhetskopia`); people wrote none in their 45 Swedish texts. Claude kept most loans (runway, due diligence, ransomware, crowdfunding), and some Swedish forms are the trade's own and stay: `driftsätta` and `regelefterlevnad` outnumber the loans in job ads, and job ads write `e-post` more than `mejl`. `loanwords/LOGG.md` has every decision.
+
 ## Limits
 
 - The human side has gaps: two case studies (14 pages could not be read), three English and no Swedish customer emails, bedtime stories from 1902 to 1926, and municipal memos in place of internal team emails.

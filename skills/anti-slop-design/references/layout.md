@@ -88,6 +88,9 @@ When the request names one element (a button, input, card, modal, nav, table, ta
 - `overflow-x: clip` on both `html` and `body`, never `hidden` (it breaks `position: sticky`) and never `100vw` widths (they overflow when a scrollbar exists).
 - Grid tracks that hold images use `minmax(0, 1fr)`, not bare `1fr`. Display headings carry `overflow-wrap: break-word; min-width: 0`, plus `hyphens: auto` with the right `lang`.
 - Leave room for strings 30 to 40% longer than English; Swedish and German compounds break naive layouts.
+- **Never turn zoom off.** The viewport is `width=device-width, initial-scale=1` and nothing more: no `user-scalable=no`, no `maximum-scale=1` (or `userScalable: false` in a framework's viewport export). People with low vision zoom in.
+- **Long tokens break, words do not.** URLs, IDs, email addresses and user content get `overflow-wrap: anywhere` inside a flex or grid child with `min-width: 0`. Body text never gets `word-break: break-all`, which splits ordinary words mid-letter.
+- **Meaning is never clipped to make cards equal.** Headings, button labels, error messages, safety text and the names that tell items apart wrap or get the room they need. Where a value must be cut (a long file name in a chip), the full text is reachable by keyboard and touch, not only on hover. A chip or badge stays on one line; a row of filter chips wraps, or ends in an operable `+3`.
 - Use `(hover: hover)` and `(pointer: coarse)` instead of width to decide hover effects and target sizes. Touch targets 44 to 48.
 - Clickable text never wraps. Fix in this order: shorten the label, then `white-space: nowrap`, then move the links behind a menu.
 - On phones everything stacks in reading order; the visual comes after the actions; tables keep the row name and action columns visible and scroll the rest.
@@ -96,4 +99,4 @@ When the request names one element (a button, input, card, modal, nav, table, ta
 
 ---
 
-Adapted from Hallmark by Together AI (MIT), unslop by Damir Sokolovsky (CC BY 4.0) and Astryx by Meta (MIT). See CREDITS.md.
+Adapted from Hallmark by Together AI (MIT), unslop by Damir Sokolovsky (CC BY 4.0), Astryx by Meta (MIT) and UI UX Pro Max by Next Level Builder (MIT). See CREDITS.md.

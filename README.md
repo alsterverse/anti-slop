@@ -4,7 +4,7 @@ Work made with AI is easy to spot. Pages get a purple gradient and an emoji on e
 
 ## What it changes
 
-Measured on a corpus of 106 texts by Claude, 160 by four other models and 96 written by people before 2022, in nine genres (see [The corpus](#the-corpus)):
+Measured on a corpus of 106 texts by Claude, 160 by four other models and 96 written by people before 2022, in ten genres, nine per language (see [The corpus](#the-corpus)):
 
 | | Without anti-slop | With anti-slop |
 | --- | --- | --- |
@@ -42,13 +42,14 @@ Each skill stands alone, with its own rules, its own linter and its own tests. T
 
 Built and maintained by Tom Murray ([@Tommurray44](https://github.com/Tommurray44)) at Alster. Questions and suggestions go in an [issue](https://github.com/alsterverse/anti-slop/issues). A finding on work that is fine is a bug: report it with the [false positive template](https://github.com/alsterverse/anti-slop/issues/new?template=false-positive.md).
 
-The design skill merges three open-source projects, taking the best from each:
+The design skill merges three open-source projects and takes rules from a fourth:
 
 | Source | What we took |
 | --- | --- |
 | [unslop](https://github.com/heydamir/unslop) (CC BY 4.0) | The process: audit, direction, nine passes. The slop catalog. The token tables. The image guide |
 | [Hallmark](https://github.com/nutlope/hallmark) (MIT) | The floor and the FAIL/REFLEX/WARN tiers. Ask once for material. Never invent facts. Layout numbers. A reviewer in fresh context. A redesign that keeps all the wiring |
 | [Astryx](https://github.com/meta/astryx) (MIT) | Frame-first layout. Rows instead of cards. Elevation by what actually overlaps. States for system, user and AI agents. The contrast test for non-text |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (MIT) | Rules only, rewritten: forms after an error, maps, charts with a finding and a table, zoom left on, long tokens and clipped text, WCAG 2.2 focus, dragging and target size, IME input in chat. Not its style databases, which pick a look by industry |
 | [21st.dev](https://github.com/serafimcloud/21st) (MIT) | Nothing copied. A component registry, not an anti-slop source. It gave the rule on restyling registry components |
 
 On top of that: rules per medium (presentations, documents, spreadsheets, graphics and email), rules for Swedish deliverables (language settings, long compounds, number, money and date formats, mock data), a deterministic linter that reads code, Office files and PDF, and a render script that turns everything into images for review.
@@ -189,7 +190,7 @@ Each skill has its own linter. All are standard library only, report in the same
 
 ### slopcheck.py, the design linter
 
-`skills/anti-slop-design/scripts/slopcheck.py` finds the common AI tells in how the work looks: in HTML, CSS, JSX/TSX, Vue, Svelte, SVG, Tailwind classes and HTML email; in `.pptx`, `.docx` and `.xlsx` (gradients, glow, emoji, capitals, font sprawl, shrunk text, text walls, filler slides, fake headings, 3D and pie charts); in PDF through poppler; and in scripts that generate decks, documents and PDFs. Contrast is computed where a CSS rule sets both the text color and the background, with tokens resolved from the file, the folder and the project. In the text it sees only what the layout shows: emoji, arrows glued to links, middle-dot strings, mock data (`Lorem ipsum`, `John Doe`, `Acme`), open placeholder tags and unrendered template variables. What the words say is left to copycheck.
+`skills/anti-slop-design/scripts/slopcheck.py` finds the common AI tells in how the work looks: in HTML, CSS, JSX/TSX, Vue, Svelte, SVG, Tailwind classes and HTML email; in `.pptx`, `.docx` and `.xlsx` (gradients, glow, emoji, capitals, font sprawl, shrunk text, text walls, filler slides, fake headings, 3D and pie charts); in PDF through poppler; and in scripts that generate decks, documents and PDFs. Contrast is computed where a CSS rule sets both the text color and the background, with tokens resolved from the file, the folder and the project. In the text it sees only what the layout shows: emoji, arrows glued to links, middle-dot strings, mock data (`Lorem ipsum`, `John Doe`, `Acme`), open placeholder tags and unrendered template variables. For access it flags zoom turned off in the viewport, `word-break: break-all` on body text and a web map whose attribution is hidden. What the words say is left to copycheck.
 
 ```bash
 python3 skills/anti-slop-design/scripts/slopcheck.py src/
@@ -237,6 +238,7 @@ Measured on the Swedish half of the corpus (54 Claude texts, 45 human texts):
 - **REFLEX `not-just-but`, `summary-opener`, `inflation`:** "inte bara X utan också Y", "Sammanfattningsvis", "spelar en avgörande roll". Rare in both Claude's and people's Swedish; there for text from other tools.
 - **REFLEX `hype`, `exclamation`, `em-dash`, `greeting`, `emoji-in-text`:** Alster's house style. People used hype words and translated English ("i världsklass", "ta till nästa nivå") in 13 percent of their texts and Claude in 2, and dashes and exclamation marks in about a third against 7 percent. The dialogue dash and ranges are Swedish typography and are not reported.
 - **WARN `unverified-claim`**, **`wordy-placeholder`** and **`mixed-language`:** a claim to confirm, an instruction in a field placeholder, and an English line in a Swedish text.
+- **WARN `translated-loan`:** a loan people in working life write as it is, rendered in Swedish (`öppen källkod`, `tidsfrist`, `dagordning`, `säkerhetskopia` and eleven more). Measured in Språkbanken's Korp: in job ads from 2024 `deadline` stands 7 211 times against 312 for `tidsfrist`, in SOU the other way round. Claude wrote such a rendering in 4 of 48 probe texts, people in none of theirs. Built with a research swarm, described in `tools/copy-corpus/loanwords/`.
 
 ### Rendering
 

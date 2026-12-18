@@ -1,6 +1,6 @@
 # Credits and licenses
 
-This skill is Alster's merge of three open-source projects. It copies and adapts text from them; the scripts are written from scratch.
+This skill is Alster's merge of three open-source projects, with rules from a fourth. It copies and adapts text from them; the scripts are written from scratch.
 
 Alster's own work in this repository is under the MIT License, in `LICENSE` at the repository root. Text adapted from unslop stays under CC BY 4.0, and text adapted from Hallmark and Astryx under their MIT licenses, below.
 
@@ -25,15 +25,24 @@ Alster's own work in this repository is under the MIT License, in `LICENSE` at t
 - Used: frame-first layout, records as rows, the content-line rule, elevation by stacking, one edge language, density tiers and control heights, the non-text contrast suppression test, system, user and agent states, feedback prominence, hover-intent timing, reduced-motion rules, the token skeleton and the evidence rule for reviews.
 - Changes: principles only, rewritten; no component code or API.
 
+## UI UX Pro Max
+
+- By Next Level Builder, <https://github.com/nextlevelbuilder/ui-ux-pro-max-skill>
+- License: MIT (below), Copyright (c) 2024 Next Level Builder
+- Used: rules from its UX guidelines and quick reference, rewritten: forms after an error (error summary, kept values, forgiving formats, unsaved changes), maps (normalized choropleths, ordered ramps, visible attribution, text and keyboard access, clustering, safe popups, reduced motion), charts (a finding in words with a table behind it, keyboard-reachable values, more chart forms), zoom left on, long tokens and clipped text, the WCAG 2.2 rules on obscured focus, dragging and target size, and IME composition and labelling in AI interfaces. Those rows cite WCAG 2.2, GOV.UK and OpenStreetMap's attribution guidelines, which we follow too.
+- Not used: the style, color, typography and product databases and the design-system generator (they pick a look by industry, which this skill does not), the landing-page patterns, the motion rules, the pie and gauge recommendations, and the other skills in the repository. The ui-styling skill there is under the Apache 2.0 license and nothing was taken from it.
+- The three checks `zoom-disabled`, `break-all` and `map-attribution` in `slopcheck.py` are written from scratch.
+
 ## 21st.dev
 
 - <https://github.com/serafimcloud/21st>, MIT, Copyright (c) 2024 21st.dev
 - A component registry, not an anti-slop source. Nothing was copied; it informed the rule on restyling registry components.
 
-## MIT License (Hallmark, Astryx)
+## MIT License (Hallmark, Astryx, UI UX Pro Max)
 
 Copyright (c) 2026 Hallmark contributors
 Copyright (c) 2026 Meta Platforms, Inc.
+Copyright (c) 2024 Next Level Builder
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

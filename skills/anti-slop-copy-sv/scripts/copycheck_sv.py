@@ -79,6 +79,27 @@ HYPE = [
 ]
 HYPE_RE = re.compile(NW_BEFORE + r"(?:" + "|".join(re.escape(w) for w in sorted(HYPE, key=len, reverse=True))
                      + r"|lås(?:er)? upp (?:din|ditt|dina|er|ert|era|potentialen|kraften))" + NW_AFTER, re.I)
+# Loans people in working life write as they are, rendered in Swedish. Measured in Språkbanken's Korp: in job ads from
+# 2024 "deadline" stands 7 211 times against 312 for "tidsfrist", in SOU the other way round. The list and its counts
+# are in tools/copy-corpus/config/loanwords-sv.json. (pattern, what people write, where the Swedish form is right)
+TRANSLATED_LOANS = [
+    (r"öpp(?:en|na|et) källkod\w*", "open source", "offentlig sektor"),
+    (r"tidsfrist\w*", "deadline", "myndighetstext, avtal och juridik"),
+    (r"dagordning\w*", "agenda", "styrelsemöten, stämmor och protokoll"),
+    (r"säkerhetskopi\w*", "backup", "gränssnitt som följer Windows och macOS"),
+    (r"smarttelefon\w*", "mobil", ""),
+    (r"utpressningsprogram\w*", "ransomware", ""),
+    (r"företagsgranskning\w*", "due diligence", ""),
+    (r"gräsrotsfinansier\w*", "crowdfunding", ""),
+    (r"lagbyggande\w*", "teambuilding", ""),
+    (r"innehållsskapar\w*", "content creator", ""),
+    (r"utkontrakter\w*", "outsourcing", "finansiell reglering"),
+    (r"medveten närvaro", "mindfulness", "vård"),
+    (r"överanpassning\w*", "overfitting", ""),
+    (r"gränssnittsutvecklar\w*", "frontend-utvecklare", ""),
+    (r"svarta fredagen", "Black Friday", ""),
+]
+TRANSLATED_LOAN_RES = [(re.compile(NW_BEFORE + pat + NW_AFTER, re.I), write, right) for pat, write, right in TRANSLATED_LOANS]
 GREETINGS = [r"\bvälkommen tillbaka\b", r"\bhej där\b", r"^\s*god (?:morgon|eftermiddag|kväll),"]
 SOCIAL_PROOF = [
     r"\b(?:betrodd|betrott|betrodda|älskad|älskat|älskade) av\b",
@@ -200,11 +221,19 @@ def language(texts) -> str:
     return "sv" if sv > en else "en"
 
 
+def quoted(text: str, m) -> bool:
+    """The match stands alone inside quotation marks: a word being mentioned, not used."""
+    marks = "\"'" + chr(0x201C) + chr(0x201D) + chr(0x2018) + chr(0x2019) + chr(0xAB) + chr(0xBB)
+    return 0 < m.start() and m.end() < len(text) and text[m.start() - 1] in marks and text[m.end()] in marks
+
+
 def word_findings(text: str, context: str):
     """Checks on one unit of text (a paragraph, a line, a text node). Returns (tier, check, message, fix)."""
     out = []
     short = text.strip()[:60]
     for h in HYPE_RE.finditer(text):
+        if quoted(text, h):
+            continue
         out.append(("REFLEX", "hype", f"Hypeord eller översatt engelska: \"{h.group(0)}\"", "Säg vad saken faktiskt gör, med ämnets egna ord"))
     if context != "cell text" and re.search(r"(?<=[\w)])!(?=\s|$|[" + QUOTES + r"])", text):
         out.append(("REFLEX", "exclamation", f"Utropstecken i {SV_CONTEXT[context]}: \"{short}\"", "Ett lugnt påstående; undanta det med skäl för en kund vars ton använder dem"))
@@ -230,6 +259,14 @@ def word_findings(text: str, context: str):
     m = INFLATION_RE.search(text)
     if m:
         out.append(("REFLEX", "inflation", f"Uppblåst betydelse: \"{m.group(0)}\"", "Säg vad det gör, med det faktum som visar det"))
+    for rx, write, right in TRANSLATED_LOAN_RES:
+        for m in rx.finditer(text):
+            if quoted(text, m) or (write == "backup" and context == "interface text"):
+                continue
+            where = f"; svenskan är rätt i {right}" if right else ""
+            out.append(("WARN", "translated-loan", f"Försvenskat lånord: \"{m.group(0)}\"; i arbetslivet skrivs oftast \"{write}\"{where}",
+                        "Skriv ordet läsaren själv säger; låt svenskan stå där den är det normala"))
+            break
     if context == "interface text":
         m = WORDY_PLACEHOLDER_RE.search(text)
         if m:

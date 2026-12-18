@@ -12,7 +12,9 @@ Every interactive control has eight states: default, hover, focus, active (press
 - **Disabled** uses three channels: reduced opacity (about .55), `cursor: not-allowed`, and the native attribute (`aria-disabled` when it must stay focusable). It says why it is disabled, in a tooltip or helper text.
 - **Loading** keeps the control's width and height steady: the spinner sits in a reserved lane at the end, the label stays or becomes the progressive verb.
 - **Success** comes from the server's answer, never without a request.
-- Hit targets 44x44 (48 on coarse pointers), even when the control looks smaller; extend with a `::before` at a negative inset.
+- Hit targets 44x44 (48 on coarse pointers), even when the control looks smaller; extend with a `::before` at a negative inset. WCAG 2.2 sets 24x24 CSS px as the floor; 44 is ours.
+- **Focus is never hidden.** A sticky header, a cookie bar or a chat launcher never covers the focused control: give the scroll container `scroll-padding-top` (and `-bottom`) the height of what sticks.
+- **Nothing needs a drag.** Every action done by dragging (sorting, sliders, resizing, panning a map) can also be done with single clicks or the keyboard.
 
 ## Data regions
 
@@ -50,7 +52,10 @@ Prominence follows persistence times urgency, with the same meaning and icon lan
 - Reserve a lane at the right edge for icons and spinners, and a helper line (`min-height: 1lh`) that the error replaces in place, so nothing jumps.
 - A one-field form is about 20rem wide; never an input and a button sharing one border.
 - **A form with no real endpoint never pretends.** It posts nowhere, says so (`Nothing was sent; this form is not connected yet`), and never shows a success state. A link with no real URL points to an in-page anchor, never an invented route.
-- Field semantics: `name`, the right `type`, `autocomplete` and `inputmode` on every field; never block paste; a failed submit moves focus to the first invalid field; every `<button>` has an explicit `type`.
+- Field semantics: `name`, the right `type`, `autocomplete` and `inputmode` on every field; never block paste; every `<button>` has an explicit `type`.
+- **A failed submit keeps everything the person typed,** valid and invalid alike (a password field may empty), and marks only the fields at fault. One error moves focus to its field. Several put an error summary at the top of the form that takes focus, says how many problems there are and links each to its field; the inline errors stay.
+- **Forgiving formats.** Normalize before validating: trim, ignore spaces, hyphens and brackets in numbers and codes, accept names with accents, hyphens and apostrophes, then store one format. Swedish formats are in [swedish.md](swedish.md).
+- **Unsaved changes are never thrown away silently.** Track whether the form has changed, and ask before a route change, a closed tab or a closed dialog discards it, with choices named by what they do (`Save`, `Discard changes`, `Keep editing`).
 - Search inputs debounce about 250ms.
 
 ## Dialogs, menus and destructive actions
@@ -80,8 +85,10 @@ AI tools come up often. Agent states reuse the system-state language; an agent-s
 - **A required human response outranks passive progress.** An approval or a question from the agent is placed and styled above any progress indicator, keeps its context, and is reachable by keyboard.
 - **Interruption** is always available: a visible Stop that works mid-stream.
 - **Generated or partial UI** mounts without exposing churn: reserve its space, show it when it is stable.
+- **Enter never sends while text is being composed.** People typing Japanese, Chinese or Korean confirm characters with Enter: check `event.isComposing` (and `keyCode 229` in older browsers) before treating Enter as send. Shift+Enter keeps the new line.
+- **Say what the AI made.** A drafted reply, a summary or a generated image that a reader could take for a person's words or a checked fact carries a plain label next to it (`Draft written by AI`, `Summary generated from 14 tickets`).
 - No sparkle icons, robot avatars or gradient orbs to signal AI. Say what the feature does (`Summarize`, `Draft reply`), and show its output.
 
 ---
 
-Adapted from Astryx by Meta (MIT) and Hallmark by Together AI (MIT). See CREDITS.md.
+Adapted from Astryx by Meta (MIT), Hallmark by Together AI (MIT) and UI UX Pro Max by Next Level Builder (MIT), with WCAG 2.2. See CREDITS.md.

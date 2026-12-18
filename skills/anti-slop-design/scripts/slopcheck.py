@@ -43,7 +43,9 @@ OFFICE = {".pptx", ".docx", ".xlsx"}
 SCRIPTS = {".js", ".ts", ".mjs", ".cjs", ".py", ".jsx", ".tsx"}
 SKIP_DIRS = {"node_modules", ".git", ".next", "dist", "build", "out", ".turbo", ".vercel", "coverage", ".svelte-kit", "vendor"}
 MARKUP = {".html", ".htm", ".jsx", ".tsx", ".vue", ".svelte", ".astro", ".mdx", ".svg"}
-PROSE = {".md", ".markdown", ".txt"}  # text files have no design to check; this linter skips them
+PROSE = {".md", ".markdown", ".txt"}
+# a selector whose rule reaches body text: the page, an article, paragraphs, list items, headings, prose wrappers
+BODY_TEXT_RE = re.compile(r"(?:^|[\s>+~])(?:html|body|main|article|section|p|li|dd|blockquote|h[1-6]|\*|\.(?:prose|article|content|body|text|copy|post|entry)[\w-]*)(?=$|[\s:.#\[>+~])", re.I)  # text files have no design to check; this linter skips them
 
 # --------------------------------------------------------------------------
 # Findings
@@ -449,6 +451,8 @@ class Linter:
         self.check_tailwind(path, src)
         self.check_css(path, src, ext)
         self.check_markup(path, src, ext)
+        if ext not in {".css", ".scss"}:
+            self.check_access(path, src, ext)
         if ext == ".svg":
             self.check_svg(path, src)
         self.check_copy(path, src, ext)
@@ -524,6 +528,16 @@ class Linter:
         for m in each(B + r"bg-clip-text" + E):
             self.add("FAIL", "gradient-text", path, src, m.start(), "Gradient text (bg-clip-text)", "Solid primary text color")
 
+        for m in each(B + r"break-all" + E):
+            if re.search(r"word-?break\s*:\s*[\"'`]?$", src[max(0, m.start() - 20):m.start()], re.I):
+                continue  # a CSS or style-object value, checked with the CSS
+            line_start = src.rfind("\n", 0, m.start()) + 1
+            line = src[line_start:src.find("\n", m.end()) if src.find("\n", m.end()) != -1 else len(src)]
+            tag = re.search(r"<(\w+)\b[^<]*$", src[line_start:m.start()])
+            if not tag or not re.fullmatch(r"p|h[1-6]|li|blockquote|dd|figcaption", tag.group(1)) or \
+                    re.search(r"mono|url|href|link|domain|host|token|hash|email|mail|key|uuid|(?<![\w])id(?![\w])|path|code", line, re.I):
+                continue  # URLs, IDs and code may break anywhere; this is about body text
+            self.add("REFLEX", "break-all", path, src, m.start(), "break-all splits ordinary words mid-letter", "break-words or overflow-wrap: anywhere on the element that holds URLs or IDs")
         for m in each(B + r"transition-all" + E):
             self.add("FAIL", "transition-all", path, src, m.start(), "transition-all", "Name the properties: transition-colors, transition-[transform,opacity]")
         for m in each(B + r"transition-\[[^\]]*\b(?:all|width|height|top|left|margin|padding)\b[^\]]*\]"):
@@ -730,6 +744,14 @@ class Linter:
                 if t and re.search(r"(?<![\w-])(?:width|height|top|left|right|bottom|margin[\w-]*|padding[\w-]*)(?![\w-])", t.group(1)):
                     self.add("FAIL", "layout-animation", path, src, at, f"Transition on a layout property ({t.group(1).strip()[:40]})", "Animate transform and opacity only")
 
+                wb = decl("word-break")
+                if wb and "break-all" in wb.group(1) and BODY_TEXT_RE.search(selector) and \
+                        not re.search(r"(?<![\w-])(?:code|pre|kbd|samp)(?![\w-])|hash|token|uuid|guid|sha|url|link|mono|id(?![\w])", selector, re.I):
+                    self.add("REFLEX", "break-all", path, src, at, "word-break: break-all splits ordinary words mid-letter", "overflow-wrap: anywhere on the element that holds URLs, IDs or user content; body text wraps at word boundaries")
+                if re.search(r"(?:maplibregl|mapboxgl)-ctrl-(?:attrib|logo)|leaflet-control-attribution|ol-attribution", selector) and \
+                        re.search(r"(?<![\w-])(?:display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?![.\d]))", lower):
+                    self.add("REFLEX", "map-attribution", path, src, at, "Map attribution hidden with CSS", "Keep the data and tile attribution visible; a compact (i) control that opens it is fine, a hidden one breaks the tile licence")
+
                 tt = decl("text-transform")
                 ls = decl("letter-spacing")
                 if tt and "uppercase" in tt.group(1) and ls and not re.match(r"\s*(?:0|normal|-)", ls.group(1)):
@@ -851,6 +873,19 @@ class Linter:
                     self.project["hex_literals"].add(c.lower())
 
     # ---- markup structure ----------------------------------------------
+
+    def check_access(self, path, src, ext):
+        """Zoom turned off, and a web map's attribution turned off without a replacement."""
+        for m in re.finditer(r"<meta\b[^>]*\bname\s*=\s*[\"']viewport[\"'][^>]*>", src, re.I):
+            if re.search(r"user-scalable\s*=\s*(?:no|0)(?![\w.])|maximum-scale\s*=\s*1(?:\.0+)?(?![\d.])", m.group(0), re.I):
+                self.add("REFLEX", "zoom-disabled", path, src, m.start(), "Zoom turned off in the viewport meta", "width=device-width, initial-scale=1 and nothing more: people with low vision zoom in")
+        for m in re.finditer(r"(?<![\w-])(?:userScalable\s*:\s*false|maximumScale\s*:\s*1(?:\.0+)?(?![\d.]))", src):
+            self.add("REFLEX", "zoom-disabled", path, src, m.start(), f"Zoom turned off in the viewport ({m.group(0)})", "Leave maximumScale and userScalable out: people with low vision zoom in")
+        if re.search(r"maplibre|mapbox|leaflet|(?<![\w-])ol/|openlayers", src, re.I):
+            readded = re.search(r"AttributionControl|control\.attribution|new\s+Attribution\b|attributionControl\s*:\s*\{|customAttribution", src)
+            if not readded:
+                for m in re.finditer(r"(?<![\w-])(?:attributionControl|attribution)\s*:\s*false(?![\w-])", src):
+                    self.add("REFLEX", "map-attribution", path, src, m.start(), f"Map attribution turned off ({m.group(0)})", "Keep the data and tile attribution visible, or add a compact attribution control back")
 
     def check_markup(self, path, src, ext):
         if ext not in MARKUP:

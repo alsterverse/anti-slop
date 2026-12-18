@@ -10,7 +10,7 @@
     {
       "name": "anti-slop",
       "description": "Three skills: anti-slop-design builds and cleans up anything visual (web, apps, decks, documents, PDF, Excel, graphics, email) so it does not look AI-generated, anti-slop-copy does the same for English text (emails, posts, proposals, case studies, reports, interface copy), and anti-slop-copy-sv for Swedish text",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "source": "./"
     }
   ]

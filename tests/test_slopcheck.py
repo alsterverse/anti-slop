@@ -47,6 +47,58 @@ class SlopcheckTest(unittest.TestCase):
         self.assertEqual(blocking, [], blocking)
         self.assertEqual(code, 0)
 
+    def write(self, d, name, text):
+        path = os.path.join(d, name)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+        return path
+
+    def found(self, path, check):
+        _, data = run(path)
+        return sum(1 for f in data["findings"] if f["check"] == check)
+
+    def test_zoom_disabled(self):
+        with tempfile.TemporaryDirectory() as d:
+            html = self.write(d, "index.html", '<!doctype html><html lang="sv"><head>\n'
+                              '<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">\n</head></html>\n')
+            nxt = self.write(d, "layout.tsx", 'import type { Viewport } from "next"\n'
+                             'export const viewport: Viewport = { width: "device-width", initialScale: 1, maximumScale: 1 }\n')
+            ok = self.write(d, "ok.html", '<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">\n')
+            self.assertEqual(self.found(html, "zoom-disabled"), 1)
+            self.assertEqual(self.found(nxt, "zoom-disabled"), 1)
+            self.assertEqual(self.found(ok, "zoom-disabled"), 0)
+
+    def test_break_all(self):
+        with tempfile.TemporaryDirectory() as d:
+            css = self.write(d, "site.css", ".article p { word-break: break-all; }\n.commit-hash code { word-break: break-all; }\n"
+                             ".url { overflow-wrap: anywhere; }\n")
+            tw = self.write(d, "Card.tsx", 'export const Card = () => <p className="text-sm break-all">{text}</p>\n')
+            # break-all on URLs, IDs, code and links is how real tools wrap them; those are left alone
+            ok = self.write(d, "Row.tsx", 'export const Row = ({ item }) => (\n  <td>\n'
+                            '    <span className="break-all font-mono text-xs">{item.url}</span>\n'
+                            '    <p className="mt-2 break-all rounded-xl font-mono">{state.token}</p>\n  </td>\n)\n')
+            links = self.write(d, "chat.css", ".bubble a { word-break: break-all; }\n#info { word-break: break-all; }\n")
+            self.assertEqual(self.found(css, "break-all"), 1)
+            self.assertEqual(self.found(tw, "break-all"), 1)
+            self.assertEqual(self.found(ok, "break-all"), 0)
+            self.assertEqual(self.found(links, "break-all"), 0)
+
+    def test_map_attribution(self):
+        with tempfile.TemporaryDirectory() as d:
+            off = self.write(d, "map.ts", 'import maplibregl from "maplibre-gl"\n'
+                             'const map = new maplibregl.Map({ container: "map", style: STYLE_URL, center: [18.07, 59.33], zoom: 11, attributionControl: false })\n')
+            back = self.write(d, "map2.ts", 'import maplibregl from "maplibre-gl"\n'
+                              'const map = new maplibregl.Map({ container: "map", style: STYLE_URL, attributionControl: false })\n'
+                              'map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right")\n')
+            leaflet = self.write(d, "plan.js", 'import L from "leaflet"\nconst map = L.map("map", { attributionControl: false }).setView([57.7, 11.97], 13)\n')
+            css = self.write(d, "map.css", ".maplibregl-ctrl-attrib { display: none; }\n")
+            other = self.write(d, "chart.ts", 'const options = { legend: { attribution: false } }\n')
+            self.assertEqual(self.found(off, "map-attribution"), 1)
+            self.assertEqual(self.found(back, "map-attribution"), 0)
+            self.assertEqual(self.found(leaflet, "map-attribution"), 1)
+            self.assertEqual(self.found(css, "map-attribution"), 1)
+            self.assertEqual(self.found(other, "map-attribution"), 0)
+
     def test_waivers(self):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "a.tsx")

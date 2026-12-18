@@ -58,6 +58,9 @@ The audit catalog for screens, and the universal signs for every medium. Decks, 
 - The KPI wall: six stat cards, gauges, sparklines in every tile → one hero figure, one chart, one table
 - A dead band of nothing under the hero; a first screen that stops halfway → compose the first screen as a whole
 - Hero sized to `100vh` (L) → sized to content and the fold, `svh`/`dvh` if needed
+- Zoom turned off in the viewport (L) → `width=device-width, initial-scale=1` and nothing more
+- `word-break: break-all` on body text (L) → `overflow-wrap: anywhere` on the URLs and IDs that need it
+- Card text, button labels or errors clipped to make cards equal → let them wrap; full text reachable without hover
 - An app squeezed into a narrow centered column → full-width shell with real proportions
 - A third section that quietly becomes a card grid on white → a composition with mass
 - An orphan item alone on a grid's last row → rebalance
@@ -100,6 +103,9 @@ This list covers what the layout shows:
 - Two charts of the same size side by side → one main chart, one smaller thing of a different kind
 - Dual y-axes → small multiples
 - Placeholder data that sums to nothing → real-looking data that adds up
+- A chart with no sentence that says its finding and no table behind it → a caption with the finding, the figures in a table
+- A map filled by raw counts or a rainbow ramp → rates or shares, one ordered ramp
+- A map with its attribution hidden (L) → the attribution visible, compact if it must be
 
 ## Visuals
 

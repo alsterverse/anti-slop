@@ -118,6 +118,12 @@ class MarkupTest(TempDirTest):
         p = self.write("a.tsx", '<button className="focus-visible:ring">Send magic link</button>\n<p>Take your time</p>\n')
         self.assertNotIn("hype", checks(run(p)))
 
+    def test_a_quoted_hype_word_is_a_mention(self):
+        q1, q2 = chr(0x201C), chr(0x201D)
+        p = self.write("post.md", f"Words like {q1}seamless{q2} and {q1}game-changing{q2} were more common in human text than in Claude's.\n")
+        self.assertNotIn("hype", checks(run(p)))
+        self.assertIn("hype", checks(run(self.write("use.md", "Our seamless platform is game-changing for every team.\n"))))
+
     def test_wordy_search_placeholder(self):
         p = self.write("search.tsx", '<input placeholder="Search anything..." />\n')
         self.assertIn("wordy-placeholder", checks(run(p), "WARN"))

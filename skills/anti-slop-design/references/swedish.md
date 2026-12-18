@@ -29,6 +29,18 @@ Format with a locale, not by hand, so separators are consistent: `Intl.NumberFor
 
 Figures in tables use `font-variant-numeric: tabular-nums` and align right. One format per screen: if one amount has öre, all do.
 
+## Forms
+
+Accept what people type, normalize it, and store one format.
+
+| Field | Accept | Store or show |
+| --- | --- | --- |
+| Phone | `070-123 45 67`, `0701234567`, `+46 70 123 45 67` | one format per screen, `070-123 45 67` in text |
+| Personnummer | `121212-1212`, `1212121212`, `19121212-1212`, `191212121212`; `+` for people over 100 | twelve digits with a hyphen, `19121212-1212` (Skatteverket's test number, never a real one in mocks) |
+| Postal code | `12345`, `123 45` | `123 45` |
+| Org number | `5566778899`, `556677-8899` | `556677-8899` |
+| Names | å, ä, ö, é, ü, hyphens and apostrophes (`Ann-Sofie Öhrn`, `D'Angelo`) | as typed |
+
 ## Mock data
 
 Plausible Swedish data, never `[Namn]`, `Lorem ipsum` or `123 456 kr`.

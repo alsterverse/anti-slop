@@ -1,0 +1,98 @@
+[
+ {
+  "id": "u01",
+  "mission": "Mjukvaruutveckling: kod, versionshantering, kodgranskning, release och deploy"
+ },
+ {
+  "id": "u02",
+  "mission": "Drift, moln, nätverk och IT-säkerhet"
+ },
+ {
+  "id": "u03",
+  "mission": "Data, analys, AI och maskininlärning"
+ },
+ {
+  "id": "u04",
+  "mission": "Produktutveckling och produktledning"
+ },
+ {
+  "id": "u05",
+  "mission": "UX, UI och grafisk design"
+ },
+ {
+  "id": "u06",
+  "mission": "Agilt arbete och projektledning"
+ },
+ {
+  "id": "u07",
+  "mission": "Startup, riskkapital och tillväxtbolag"
+ },
+ {
+  "id": "u08",
+  "mission": "Marknadsföring, varumärke och content"
+ },
+ {
+  "id": "u09",
+  "mission": "Sociala medier, LinkedIn och kreatörer"
+ },
+ {
+  "id": "u10",
+  "mission": "Försäljning, B2B och kundrelationer"
+ },
+ {
+  "id": "u11",
+  "mission": "E-handel, retail och logistik mot konsument"
+ },
+ {
+  "id": "u12",
+  "mission": "Konsultbranschen, strategi och management"
+ },
+ {
+  "id": "u13",
+  "mission": "HR, rekrytering och arbetsgivarvarumärke"
+ },
+ {
+  "id": "u14",
+  "mission": "Ekonomi, finans och affärsmodeller"
+ },
+ {
+  "id": "u15",
+  "mission": "Möten, kontorsvardag, distansarbete och verktyg som Slack och Teams"
+ },
+ {
+  "id": "u16",
+  "mission": "Ledarskap, coaching och personlig utveckling"
+ },
+ {
+  "id": "u17",
+  "mission": "Media, kommunikation, PR och journalistik om teknik och affärer"
+ },
+ {
+  "id": "u18",
+  "mission": "Spel, streaming, konsumentteknik och appar"
+ },
+ {
+  "id": "u19",
+  "mission": "Internetkultur och vardagsspråk hos svenskar mellan 20 och 35 år"
+ },
+ {
+  "id": "u20",
+  "mission": "Engelska uttryck och idiom som svenskar använder som de är i tal och skrift i arbetslivet"
+ },
+ {
+  "id": "u21",
+  "mission": "Yrkestitlar och roller i svenska platsannonser och på LinkedIn"
+ },
+ {
+  "id": "u22",
+  "mission": "Språkrådets och Isofs svenska ersättningsord för engelska lån: vilka används och vilka används inte"
+ },
+ {
+  "id": "u23",
+  "mission": "Skeptiker: svenska ord som har vunnit över engelskan i arbetslivet, där engelskan vore fel eller tillgjord. Leta efter par med riktningen svenskan"
+ },
+ {
+  "id": "u24",
+  "mission": "Skeptiker: register där engelska lån är fel, som myndighetstext, klarspråk, vård, skola och text till äldre läsare. Leta efter par med riktningen svenskan och ange registret"
+ }
+]

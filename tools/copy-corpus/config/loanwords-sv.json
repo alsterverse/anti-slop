@@ -1,0 +1,290 @@
+{
+ "method": "Counts per register in Språkbanken's Korp (vardag: Flashback DATOR and EKONOMI, Familjeliv; arbetsliv: Arbetsförmedlingen's job ads 2024; nyheter: DN, SvD and Aftonbladet 2024; myndighet: SOU). claude_wrote_sv counts 48 probe texts and 54 Swedish corpus texts by Claude; people_wrote_sv the 45 Swedish texts by people. See tools/copy-corpus/loanwords/LOGG.md.",
+ "pairs": [
+  {
+   "sv": "öppen källkod",
+   "write": "open source",
+   "swedish_right_in": "offentlig sektor",
+   "korp_sv": {
+    "vardag": 1930,
+    "arbetsliv": 84,
+    "nyheter": 0,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 5161,
+    "arbetsliv": 1461,
+    "nyheter": 0,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 2,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "tidsfrist",
+   "write": "deadline",
+   "swedish_right_in": "myndighetstext, avtal och juridik",
+   "korp_sv": {
+    "vardag": 242,
+    "arbetsliv": 312,
+    "nyheter": 64,
+    "myndighet": 3788
+   },
+   "korp_en": {
+    "vardag": 5718,
+    "arbetsliv": 7211,
+    "nyheter": 814,
+    "myndighet": 10
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "dagordning",
+   "write": "agenda",
+   "swedish_right_in": "styrelsemöten, stämmor och protokoll",
+   "korp_sv": {
+    "vardag": 149,
+    "arbetsliv": 161,
+    "nyheter": 306,
+    "myndighet": 1452
+   },
+   "korp_en": {
+    "vardag": 3375,
+    "arbetsliv": 2800,
+    "nyheter": 2042,
+    "myndighet": 992
+   },
+   "claude_wrote_sv": 1,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "säkerhetskopia",
+   "write": "backup",
+   "swedish_right_in": "gränssnitt som följer Windows och macOS",
+   "korp_sv": {
+    "vardag": 2432,
+    "arbetsliv": 0,
+    "nyheter": 1,
+    "myndighet": 16
+   },
+   "korp_en": {
+    "vardag": 26367,
+    "arbetsliv": 896,
+    "nyheter": 127,
+    "myndighet": 25
+   },
+   "claude_wrote_sv": 1,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "smarttelefon",
+   "write": "mobil",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 263,
+    "arbetsliv": 30,
+    "nyheter": 22,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 15350,
+    "arbetsliv": 1360,
+    "nyheter": 324,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "utpressningsprogram",
+   "write": "ransomware",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 1,
+    "arbetsliv": 0,
+    "nyheter": 0,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 799,
+    "arbetsliv": 11,
+    "nyheter": 34,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "företagsgranskning",
+   "write": "due diligence",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 0,
+    "arbetsliv": 0,
+    "nyheter": 0,
+    "myndighet": 5
+   },
+   "korp_en": {
+    "vardag": 146,
+    "arbetsliv": 175,
+    "nyheter": 0,
+    "myndighet": 26
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "gräsrotsfinansiering",
+   "write": "crowdfunding",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 0,
+    "arbetsliv": 0,
+    "nyheter": 2,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 196,
+    "arbetsliv": 1,
+    "nyheter": 10,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "lagbyggande",
+   "write": "teambuilding",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 16,
+    "arbetsliv": 10,
+    "nyheter": 7,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 27,
+    "arbetsliv": 2515,
+    "nyheter": 31,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "innehållsskapare",
+   "write": "content creator",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 16,
+    "arbetsliv": 18,
+    "nyheter": 4,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 70,
+    "arbetsliv": 221,
+    "nyheter": 8,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "utkontraktering",
+   "write": "outsourcing",
+   "swedish_right_in": "finansiell reglering",
+   "korp_sv": {
+    "vardag": 1,
+    "arbetsliv": 10,
+    "nyheter": 0,
+    "myndighet": 57
+   },
+   "korp_en": {
+    "vardag": 284,
+    "arbetsliv": 710,
+    "nyheter": 6,
+    "myndighet": 40
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "medveten närvaro",
+   "write": "mindfulness",
+   "swedish_right_in": "vård",
+   "korp_sv": {
+    "vardag": 2,
+    "arbetsliv": 10,
+    "nyheter": 0,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 30,
+    "arbetsliv": 152,
+    "nyheter": 69,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "överanpassning",
+   "write": "overfitting",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 4,
+    "arbetsliv": 0,
+    "nyheter": 0,
+    "myndighet": 6
+   },
+   "korp_en": {
+    "vardag": 66,
+    "arbetsliv": 0,
+    "nyheter": 0,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "gränssnittsutvecklare",
+   "write": "frontend-utvecklare",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 1,
+    "arbetsliv": 4,
+    "nyheter": 0,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 24,
+    "arbetsliv": 380,
+    "nyheter": 0,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  },
+  {
+   "sv": "svarta fredagen",
+   "write": "Black Friday",
+   "swedish_right_in": null,
+   "korp_sv": {
+    "vardag": 16,
+    "arbetsliv": 0,
+    "nyheter": 0,
+    "myndighet": 0
+   },
+   "korp_en": {
+    "vardag": 2098,
+    "arbetsliv": 12,
+    "nyheter": 4,
+    "myndighet": 0
+   },
+   "claude_wrote_sv": 0,
+   "people_wrote_sv": 0
+  }
+ ]
+}

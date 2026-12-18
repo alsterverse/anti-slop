@@ -182,9 +182,30 @@ class ProseTest(TempDirTest):
         found = checks(run(self.write("pitch.md", text)), "REFLEX")
         self.assertTrue({"not-just-but", "inflation", "hype", "summary-opener"} <= found, found)
 
+    def test_a_quoted_hype_word_is_a_mention(self):
+        q1, q2 = chr(0x201D), chr(0x201D)
+        text = f"Hypeord som {q1}banbrytande{q2} och {q1}i världsklass{q2} fanns oftare hos människorna än hos Claude.\n"
+        self.assertNotIn("hype", checks(run(self.write("omnamnt.md", text))))
+        self.assertIn("hype", checks(run(self.write("bruk.md", "Vår banbrytande plattform i världsklass hjälper kommunen.\n"))))
+
     def test_ordinary_words_are_not_hype(self):
         text = "Bokningen är enkel och du får svar direkt. Vi är glada över det smidiga samarbetet och ser fram emot spännande projekt.\n"
         self.assertNotIn("hype", checks(run(self.write("vanlig.md", text))))
+
+    def test_translated_loans_warn(self):
+        text = ("Vi släpper verktyget som öppen källkod i dag, och tidsfristen för synpunkter är fredag. "
+                "Ta en säkerhetskopia innan du uppdaterar.\n")
+        found = [f for f in run(self.write("forsvenskat.md", text))["findings"] if f["check"] == "translated-loan"]
+        self.assertEqual(len(found), 3, [f["message"] for f in found])
+        self.assertTrue(all(f["tier"] == "WARN" for f in found))
+        loans = "Vi släpper verktyget som open source i dag, och deadline för synpunkter är fredag. Ta en backup innan du uppdaterar.\n"
+        self.assertNotIn("translated-loan", checks(run(self.write("lan.md", loans))))
+        q = chr(0x201D)
+        self.assertNotIn("translated-loan", checks(run(self.write("omnamnt.md", f"Ingen i branschen säger {q}öppen källkod{q} längre.\n"))))
+
+    def test_backup_in_an_interface_is_the_system_word(self):
+        p = self.write("Settings.tsx", '<button type="button">Säkerhetskopiera nu</button>\n<p>Senaste säkerhetskopian togs i går.</p>\n')
+        self.assertNotIn("translated-loan", checks(run(p)))
 
     def test_cadence_warns(self):
         self.assertIn("rhythm", checks(run(self.write("start.md", CADENCE)), "WARN"))
